@@ -1,0 +1,1802 @@
+{
+ "firstcontributions/first-contributions": {
+  "description": "Tutorial repository that walks beginners through making their first open-source pull request.",
+  "category": "education",
+  "durability_prior": 5,
+  "verdict": "Genuine momentum",
+  "rationale": "A ten-year-old project whose activity has nothing to do with this post; the pull requests are the tutorial exercise itself, so the momentum is real but not launch-driven. Since launch: 281 outside people (2 issues, 298 PRs), 500+ commits by 295 authors on 8 days. HN score 2 with 0 comments. Stars now: 57163.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "danieldaeschle/rusty-teams": {
+  "description": "Fast native Microsoft Teams chat client written in Rust.",
+  "category": "desktop app",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "Broadest outside contribution of any young project in the window despite modest HN attention, with a clear audience of Teams users who want a lighter client. Since launch: 55 outside people (111 issues, 158 PRs), 210 commits by 30 authors on 19 days. HN score 8 with 3 comments. Stars now: 465.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "maximhq/bifrost": {
+  "description": "Open-source AI gateway that unifies access to many LLM providers.",
+  "category": "AI infrastructure",
+  "durability_prior": 5,
+  "verdict": "Genuine momentum",
+  "rationale": "A mature project with a large contributor base; the post was a milestone announcement that drew no HN interest, so its momentum predates the launch and does not depend on it. Since launch: 55 outside people (30 issues, 181 PRs), 500+ commits by 40 authors on 16 days. HN score 1 with 0 comments. Stars now: 10409.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "gary23w/f-ck_data_brokers": {
+  "description": "Python script that sends opt-out and deletion requests to data brokers.",
+  "category": "privacy tool",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "The loudest launch of the week, and the attention converted: dozens of outsiders filed issues and PRs and development continued on most days. Broker lists need constant upkeep, which a contributor base suits. Since launch: 54 outside people (50 issues, 63 PRs), 235 commits by 28 authors on 18 days. HN score 262 with 60 comments. Stars now: 6200.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "blotato/contentskills": {
+  "description": "Skills that let AI agents create and edit short videos, with a web app for review.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Genuine momentum",
+  "rationale": "Adoption came through channels other than HN, likely the company's own audience; outside issues and PRs from many people support real use. Since launch: 22 outside people (32 issues, 63 PRs), 138 commits by 11 authors on 14 days. HN score 1 with 0 comments. Stars now: 749.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "reylosql/reylo": {
+  "description": "Imports .sql files into TypeScript with full type inference and no code generation.",
+  "category": "developer tool",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "Issues from many outsiders show people are trying it on real code, and development is intense. It solves a recurring problem for a large audience. Since launch: 15 outside people (31 issues, 7 PRs), 500+ commits by 6 authors on 17 days. HN score 1 with 1 comment. Stars now: 1954.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "dharmeshgurnani/codeotter": {
+  "description": "Self-hosted AI code review that scores pull requests and applies merge gates.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Contributor counts are high relative to the star count and HN reception, which points to an organised team or coordinated accounts more than organic adoption. Since launch: 11 outside people (2 issues, 20 PRs), 155 commits by 15 authors on 14 days. HN score 3 with 0 comments. Stars now: 16.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "akshaysharma1088/dataranger": {
+  "description": "AI agent that finds data quality incidents and applies only fixes it can verify against the source.",
+  "category": "data tooling",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Many commit authors and outside PRs but almost no stars or HN interest and no outside issues, which looks like a coordinated team more than users arriving. Since launch: 12 outside people (0 issues, 20 PRs), 82 commits by 12 authors on 14 days. HN score 1 with 0 comments. Stars now: 27.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "axelixlabs/axelix": {
+  "description": "Open-source platform for running and diagnosing Spring Boot microservices.",
+  "category": "developer platform",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Steady team development on an older repository; the outside issues and PRs come from few accounts, likely unlisted team members, so adoption beyond the team is unproven. Since launch: 10 outside people (48 issues, 72 PRs), 147 commits by 9 authors on 17 days. HN score 2 with 0 comments. Stars now: 208.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "pierridotite/mobile-agent-testers": {
+  "description": "Runs AI testers on many iOS and Android phones in parallel and replays their paths as tests.",
+  "category": "testing tool",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "Attention came from outside HN and the star count cannot be verified as organic, but issues and PRs from many people and a high fork count support real use. Since launch: 15 outside people (15 issues, 25 PRs), 71 commits by 11 authors on 12 days. HN score 1 with 0 comments. Stars now: 4458.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "webbrain-one/webbrain": {
+  "description": "Open-source AI browser agent for Chrome and Firefox that works with local LLMs.",
+  "category": "AI agent",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "An established project where solid HN interest is matched by many commit authors and outside contributors. Since launch: 10 outside people (2 issues, 10 PRs), 436 commits by 12 authors on 15 days. HN score 32 with 13 comments. Stars now: 1889.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "YashwanthKamireddi/Skykeep": {
+  "description": "Brings iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos to Windows, Linux and Android.",
+  "category": "desktop app",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "Meets a clear unmet need, and users responded with issues and PRs despite little HN attention. Since launch: 20 outside people (18 issues, 37 PRs), 329 commits by 3 authors on 13 days. HN score 3 with 0 comments. Stars now: 1062.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "naxhq/NexQ": {
+  "description": "Open-source AI meeting assistant that transcribes calls live and answers from your notes.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Genuine momentum",
+  "rationale": "An established project with many authors and a steady flow of outside issues and PRs; the category is crowded, which tempers durability. Since launch: 17 outside people (24 issues, 51 PRs), 500+ commits by 10 authors on 9 days. HN score 1 with 0 comments. Stars now: 210.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "icons8/hub": {
+  "description": "Coordinator for running many Claude Code or Codex sessions from a browser or Telegram.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "Very young, with outside issues and PRs from many people within weeks; agent orchestrators are a crowded field, so staying power is uncertain. Since launch: 17 outside people (11 issues, 22 PRs), 500+ commits by 7 authors on 7 days. HN score 2 with 2 comments. Stars now: 121.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "raymond-van/animama": {
+  "description": "Open-source AI desktop companion with 3D avatars.",
+  "category": "consumer app",
+  "durability_prior": 3,
+  "verdict": "Genuine momentum",
+  "rationale": "Regular releases and a steady flow of outside issues and PRs show an active user community, though the post itself drew no HN interest. Since launch: 11 outside people (8 issues, 9 PRs), 245 commits by 3 authors on 11 days. HN score 1 with 0 comments. Stars now: 295.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Stellenbosch-Technologies/rhebok": {
+  "description": "Local retrieval and memory for AI coding agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "All outside activity is PRs from a few accounts with no issues, which looks like team members; there is little sign of outside users yet. Since launch: 6 outside people (0 issues, 77 PRs), 82 commits by 6 authors on 13 days. HN score 4 with 0 comments. Stars now: 14.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "BrightRaider/universal-gpu-unlock": {
+  "description": "Pre-boot UEFI tool that claims to unlock tensor features on NVIDIA RTX GPUs.",
+  "category": "system utility",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Issues from several people show it is being tried, but the claim is unusual, firmware-level tools carry risk, and it rests on one author. Since launch: 11 outside people (14 issues, 0 PRs), 64 commits by 1 author on 13 days. HN score 1 with 0 comments. Stars now: 105.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "oxydizer/rediwm": {
+  "description": "Independent Wayland desktop environment written in Zig, with its own compositor and toolkit.",
+  "category": "desktop environment",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "Strong HN discussion is backed by heavy continued development from several authors; outside participation is still small and desktop environments are hard to sustain. Since launch: 4 outside people (4 issues, 2 PRs), 345 commits by 5 authors on 14 days. HN score 66 with 29 comments. Stars now: 273.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "datadog-labs/ephyra": {
+  "description": "Property-based testing library from Datadog research, designed for use with AI agents.",
+  "category": "developer tool",
+  "durability_prior": 4,
+  "verdict": "Genuine momentum",
+  "rationale": "Backed by a funded research team with sustained development; the outside counts are concentrated in few accounts and likely include Datadog staff. Since launch: 8 outside people (68 issues, 38 PRs), 72 commits by 5 authors on 9 days. HN score 1 with 0 comments. Stars now: 908.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "adventists-ai/sophon-realtime": {
+  "description": "Open full-duplex voice model that runs on a single 24 GB GPU.",
+  "category": "AI model",
+  "durability_prior": 4,
+  "verdict": "Early but promising",
+  "rationale": "Substantial stars for a young repository, continued commits and some outside contribution; open voice models have a clear audience. Since launch: 6 outside people (6 issues, 9 PRs), 59 commits by 3 authors on 10 days. HN score 6 with 0 comments. Stars now: 825.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "hyper-elements/hyper-elements": {
+  "description": "React components and tools for building emails, web pages, PDFs and images.",
+  "category": "developer library",
+  "durability_prior": 3,
+  "verdict": "Genuine momentum",
+  "rationale": "An established library with outside issues and PRs from several people since the post, though its own commit activity is light. Since launch: 11 outside people (5 issues, 10 PRs), 11 commits by 2 authors on 7 days. HN score 4 with 0 comments. Stars now: 671.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "RitualDev-Lab/poly": {
+  "description": "One CLI across many language package managers, aimed at AI coding agents.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Several commit authors and outside PRs but almost no stars and no outside issues, which suggests a team or automated accounts more than users. Since launch: 5 outside people (0 issues, 11 PRs), 50 commits by 7 authors on 8 days. HN score 2 with 0 comments. Stars now: 4.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "scarif-labs/horus": {
+  "description": "Runs Claude Code, Codex and OpenCode in a Linux workspace on an Android phone, without root.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Users are clearly arriving, with issues from many people, but the public repository shows almost no development since the post, so demand is not being met in the open. Since launch: 44 outside people (66 issues, 2 PRs), 2 commits by 2 authors on 2 days. HN score 5 with 2 comments. Stars now: 177.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Zabaca/peat": {
+  "description": "Fork of Neon's serverless Postgres kept on current Postgres releases, with a Kubernetes operator.",
+  "category": "database",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "The second-loudest launch, with real follow-through in commits; outside PRs come from few accounts and its value depends on keeping pace with upstream. Since launch: 5 outside people (4 issues, 62 PRs), 166 commits by 3 authors on 9 days. HN score 92 with 19 comments. Stars now: 221.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "samlazs/libre-terminal": {
+  "description": "Free local market research terminal with dashboards across asset classes.",
+  "category": "finance tool",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "One author shipping almost daily with a little outside participation; promising but dependent on a single maintainer. Since launch: 2 outside people (4 issues, 5 PRs), 123 commits by 1 author on 17 days. HN score 1 with 0 comments. Stars now: 59.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Shreyas123g/AutumnDeck": {
+  "description": "Native Windows 11 taskbar styler, docks, widgets and live wallpapers in Rust.",
+  "category": "desktop customisation",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "Outside issues from a few users and steady solo development; a real niche audience but a single maintainer. Since launch: 4 outside people (22 issues, 1 PR), 67 commits by 1 author on 11 days. HN score 3 with 0 comments. Stars now: 58.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "eigenorbit/eigenkit": {
+  "description": "Python library to define a quantum circuit once and run it on many back ends.",
+  "category": "scientific library",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Several authors and outside PRs but little wider attention; likely a small team building in the open. Since launch: 4 outside people (1 issue, 16 PRs), 23 commits by 6 authors on 7 days. HN score 2 with 0 comments. Stars now: 44.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "cerulion-inc/cerulion": {
+  "description": "Open-source Rust runtime and AI harness for robot workflows.",
+  "category": "robotics",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Active company development, but outside issues and PRs come from very few accounts, so there is little evidence of adoption beyond the team. Since launch: 3 outside people (41 issues, 101 PRs), 68 commits by 2 authors on 11 days. HN score 10 with 2 comments. Stars now: 146.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "kunkka19xx/look": {
+  "description": "Keyboard-first launcher for macOS, Windows and Linux, an alternative to Spotlight and Raycast.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An established project with a user base and some outside PRs, but light development since the post and little HN interest. Since launch: 9 outside people (4 issues, 8 PRs), 4 commits by 4 authors on 4 days. HN score 2 with 3 comments. Stars now: 1421.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "cubeplexai/cubepod": {
+  "description": "E2B-compatible sandbox platform with persistent root filesystems on Kubernetes.",
+  "category": "AI infrastructure",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Development continues, but the outside issues and PRs are concentrated in a few accounts, likely the team. Since launch: 3 outside people (15 issues, 29 PRs), 48 commits by 3 authors on 9 days. HN score 1 with 0 comments. Stars now: 96.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "lifan-builds/faster-mac-use": {
+  "description": "Background Chrome and macOS automation for AI agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Frequent commits from two authors but almost no outside participation. Since launch: 1 outside person (0 issues, 1 PR), 100 commits by 2 authors on 16 days. HN score 6 with 0 comments. Stars now: 29.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "charmbracelet/turtle": {
+  "description": "Cross-platform Go implementation of Unix core utilities as an importable library, from Charm.",
+  "category": "developer library",
+  "durability_prior": 4,
+  "verdict": "Early but promising",
+  "rationale": "Maintained by a team with a strong record of durable Go tools, with steady commits; outside participation is small so far. Since launch: 2 outside people (1 issue, 1 PR), 86 commits by 4 authors on 9 days. HN score 4 with 0 comments. Stars now: 118.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "MacroMag-os/MacroMag-os": {
+  "description": "Lightweight Linux desktop distribution with its own shell and package tools.",
+  "category": "operating system",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Commits continue, but there is almost no outside interest and new Linux distributions rarely find an audience. Since launch: 1 outside person (0 issues, 1 PR), 94 commits by 4 authors on 12 days. HN score 1 with 0 comments. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "oim-media/oim": {
+  "description": "Open format for interactive images carried inside a signed PNG.",
+  "category": "file format",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "The many outside PRs come from a single account, likely automation or the author; there is no sign of other users. Since launch: 1 outside person (0 issues, 133 PRs), 140 commits by 1 author on 16 days. HN score 1 with 1 comment. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "sao-coding/locus": {
+  "description": "Fast GPU-rendered database client for Windows, built with Rust and GPUI.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Hundreds of stars but no outside issues, which is unusual for a desktop app people are using; development is steady. Since launch: 1 outside person (0 issues, 9 PRs), 76 commits by 2 authors on 14 days. HN score 1 with 0 comments. Stars now: 306.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "word-sys/word-sys-pdf-editor": {
+  "description": "Simple PDF editor for Debian-based Linux distributions.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An older project with modest stars and a little outside activity; the post changed nothing visible. Since launch: 3 outside people (4 issues, 1 PR), 71 commits by 2 authors on 8 days. HN score 1 with 0 comments. Stars now: 187.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "auditstream/auditstream": {
+  "description": "Database audit trail engine written in Rust.",
+  "category": "database tooling",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Issue and PR volume is very high but comes from two accounts, which indicates internal or automated workflow, not outside adoption. Since launch: 2 outside people (84 issues, 117 PRs), 127 commits by 2 authors on 10 days. HN score 1 with 0 comments. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Spilveru/mergeon": {
+  "description": "GPU-accelerated cross-platform desktop Git client written in Rust.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "Good HN reception followed by continued commits and the first outside issues and PRs; small numbers, but they point the same way. Since launch: 2 outside people (6 issues, 3 PRs), 41 commits by 2 authors on 10 days. HN score 17 with 1 comment. Stars now: 83.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "ArcadeMakerSources/ArcadeMaker": {
+  "description": "Cross-platform 2D game engine with its own programming language and IDE.",
+  "category": "game engine",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "A long-running hobby engine with steady commits and a few outside PRs; the post drew no interest. Since launch: 2 outside people (0 issues, 2 PRs), 64 commits by 2 authors on 10 days. HN score 1 with 0 comments. Stars now: 165.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "andreabuttarelli/feega": {
+  "description": "Visual editor that writes changes made on a running app back to the code.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Very high commit volume and a few outsiders, but no HN interest; too early to separate use from activity. Since launch: 3 outside people (3 issues, 3 PRs), 500+ commits by 3 authors on 7 days. HN score 1 with 0 comments. Stars now: 160.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "CAPHTECH/kestrom": {
+  "description": "Tool for making range-limited edits to language models that can be verified byte for byte.",
+  "category": "AI research tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo project; the outside PRs come from one account and there is no other sign of users. Since launch: 1 outside person (0 issues, 36 PRs), 121 commits by 1 author on 12 days. HN score 1 with 0 comments. Stars now: 20.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "riffkit/riffsheet": {
+  "description": "Lets a coding agent break down a short video shot by shot on your machine.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "High solo commit volume and a few outside issues; a narrow use case. Since launch: 3 outside people (5 issues, 1 PR), 225 commits by 1 author on 7 days. HN score 5 with 0 comments. Stars now: 31.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "GenesisAgentInfra/genesis": {
+  "description": "Maps a codebase as business flows and shows which agent changes are untested or risky.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "Reasonable HN interest and stars for a young project, with a few outsiders engaging and commits continuing. Since launch: 3 outside people (4 issues, 5 PRs), 12 commits by 2 authors on 6 days. HN score 14 with 1 comment. Stars now: 93.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "fwilhe2/grind": {
+  "description": "OpenDocument-native office suite written in Rust.",
+  "category": "desktop app",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Intense development by two authors, but no outside participation, and an office suite is a very large undertaking for a small team. Since launch: 0 outside people (0 issues, 0 PRs), 478 commits by 2 authors on 17 days. HN score 5 with 2 comments. Stars now: 10.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "taipei49314/checkwash": {
+  "description": "Flags Git diffs that weaken tests, offline and without an LLM.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Useful idea with continued commits, but almost no outside interest. Since launch: 1 outside person (0 issues, 1 PR), 147 commits by 2 authors on 10 days. HN score 2 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "navbuildz/ai-usage-menu": {
+  "description": "Mac menu bar app showing Claude Code and Codex usage limits.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A small utility with little uptake in a crowded niche. Since launch: 1 outside person (1 issue, 1 PR), 21 commits by 2 authors on 10 days. HN score 1 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "open-kanvas/kanvas": {
+  "description": "Visual workspace where an AI agent shows charts, checklists and tables over MCP.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "The outside PRs come from one account; no sign of other users. Since launch: 1 outside person (0 issues, 33 PRs), 258 commits by 1 author on 11 days. HN score 1 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "userisaziz/google-maps-leads-scraper": {
+  "description": "Open-source Google Maps scraper for lead generation.",
+  "category": "scraper",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "An older repository with a few hundred stars and steady commits; scrapers attract users but break often and carry terms-of-service risk. Since launch: 2 outside people (2 issues, 1 PR), 83 commits by 2 authors on 7 days. HN score 1 with 0 comments. Stars now: 368.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "swperb/anvilcad": {
+  "description": "Free parametric 3D CAD in Rust with its own geometry kernel.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Steady development and one outside user filing issues; CAD kernels take years, so this is very early. Since launch: 1 outside person (3 issues, 0 PRs), 95 commits by 2 authors on 9 days. HN score 2 with 1 comment. Stars now: 26.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "cowana-ai/yamori": {
+  "description": "Shows code as linked pseudocode beside the editor.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Heavy commit activity but essentially no outside interest. Since launch: 0 outside people (0 issues, 0 PRs), 275 commits by 2 authors on 15 days. HN score 1 with 0 comments. Stars now: 1.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "iray-tno/hozo": {
+  "description": "Compiler that turns React Native components into native UI and semantic HTML.",
+  "category": "developer framework",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "One author committing heavily with no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 500+ commits by 1 author on 17 days. HN score 5 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "calypso-so/elephant-mcp": {
+  "description": "MCP server that lets AI chat tools answer from your PDFs and documents.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake; the outside PRs come from two accounts. Since launch: 2 outside people (0 issues, 16 PRs), 16 commits by 1 author on 7 days. HN score 1 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Takashiidobe/slate": {
+  "description": "C to Rust transpiler.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Sustained solo work with no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 306 commits by 1 author on 16 days. HN score 3 with 0 comments. Stars now: 8.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "ParamThakkar123/simulusion": {
+  "description": "PyTorch library implementing several world-model algorithms behind one API.",
+  "category": "ML library",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An older library with a small contributor base and modest activity. Since launch: 1 outside person (0 issues, 1 PR), 15 commits by 2 authors on 8 days. HN score 2 with 0 comments. Stars now: 48.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Caistro-Labs/poros": {
+  "description": "Streaming LoRA fine-tuning engine for models larger than GPU memory.",
+  "category": "ML tooling",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Young, with continued commits and a few outside PRs from one person; the claim would matter if it holds up. Since launch: 1 outside person (0 issues, 6 PRs), 38 commits by 2 authors on 8 days. HN score 1 with 0 comments. Stars now: 31.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "phnx-labs/browser-cli": {
+  "description": "Lets a coding agent drive the browsers you are already signed into.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "The outside PRs come from one account; almost no stars. Since launch: 1 outside person (0 issues, 20 PRs), 34 commits by 1 author on 9 days. HN score 1 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "verfy-dev/verfy": {
+  "description": "Checks an AI coding agent's tool calls before they run.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with no outside interest. Since launch: 0 outside people (0 issues, 0 PRs), 178 commits by 1 author on 15 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "BetaYao/seahelm": {
+  "description": "Native macOS workspace for running coding agents in parallel git worktrees.",
+  "category": "desktop app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Steady solo commits but no outside participation in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 85 commits by 1 author on 15 days. HN score 2 with 0 comments. Stars now: 23.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "okcontract/zean": {
+  "description": "Translates Zig functions into executable Lean models for proving behaviour.",
+  "category": "formal verification",
+  "durability_prior": 3,
+  "verdict": "Early but promising",
+  "rationale": "A niche but serious tool with reasonable interest for its size, continued commits and the first outside issues and PRs. Since launch: 2 outside people (3 issues, 4 PRs), 50 commits by 1 author on 6 days. HN score 7 with 1 comment. Stars now: 69.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "rajrajak99/kavach-ai": {
+  "description": "Static security scanner with automatic patch generation for CI.",
+  "category": "security tool",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Makes a zero-false-positive claim that no scanner can support, and has almost no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 31 commits by 2 authors on 12 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "samarthputhraya/Modelpin": {
+  "description": "Replays an LLM app's real traffic to show what changes when switching models.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A real problem, but almost no stars or outside participation. Since launch: 1 outside person (1 issue, 0 PRs), 95 commits by 1 author on 8 days. HN score 1 with 1 comment. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Hyuntae-Jeong/Woodada": {
+  "description": "Taskbar cat animation that runs faster as CPU load rises.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A novelty with minimal uptake. Since launch: 1 outside person (1 issue, 2 PRs), 25 commits by 1 author on 8 days. HN score 1 with 0 comments. Stars now: 14.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "aciceri/omfp": {
+  "description": "Hackable local workspace for coding agents with persistent sessions and scheduled jobs.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Steady solo commits and a few dozen stars but no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 99 commits by 1 author on 13 days. HN score 2 with 1 comment. Stars now: 32.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Sam-CodesAI/SutraDB": {
+  "description": "Embedded hybrid vector and BM25 database in Rust.",
+  "category": "database",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Posted twice with no response; solo development. Since launch: 0 outside people (0 issues, 0 PRs), 46 commits by 1 author on 13 days. HN score 1 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "owgreen-dev/x12sdk": {
+  "description": "Python library to read, validate and generate HIPAA X12 healthcare files.",
+  "category": "developer library",
+  "durability_prior": 4,
+  "verdict": "No meaningful traction",
+  "rationale": "Addresses a real, recurring need in healthcare software, but there is no uptake yet. Since launch: 0 outside people (0 issues, 0 PRs), 29 commits by 2 authors on 11 days. HN score 1 with 0 comments. Stars now: 5.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "lian84/memora": {
+  "description": "Self-hosted, file-first personal AI assistant.",
+  "category": "AI assistant",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with little outside interest. Since launch: 0 outside people (0 issues, 0 PRs), 88 commits by 1 author on 12 days. HN score 1 with 0 comments. Stars now: 11.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Intelligible/elbi": {
+  "description": "Data science harness that gives an agent an empirical memory.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "A small team project with light activity and a couple of outside contributors. Since launch: 2 outside people (1 issue, 4 PRs), 30 commits by 3 authors on 4 days. HN score 4 with 1 comment. Stars now: 49.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "bohmian-ai/wyrd": {
+  "description": "Real-time verification workflows for AI systems.",
+  "category": "AI tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Many commits on few days and one outside contributor; purpose and audience are still vague. Since launch: 1 outside person (0 issues, 4 PRs), 169 commits by 1 author on 7 days. HN score 3 with 0 comments. Stars now: 34.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "simonharrer/visual-mode": {
+  "description": "Lets you point at the screen and talk to instruct a coding agent.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Early and small, with one outside issue. Since launch: 1 outside person (1 issue, 0 PRs), 67 commits by 2 authors on 6 days. HN score 1 with 0 comments. Stars now: 11.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Drums-Labs/drumsd": {
+  "description": "Daemon that runs many isolated Linux desktops per server for computer-use agent training.",
+  "category": "AI infrastructure",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Hundreds of stars but only one outside participant, so the stars are not yet matched by visible use. Since launch: 1 outside person (0 issues, 4 PRs), 29 commits by 2 authors on 6 days. HN score 1 with 0 comments. Stars now: 377.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "vitali84/pdf-to-csv-table-extactor": {
+  "description": "Local Python library for extracting tables from digital and scanned PDFs.",
+  "category": "developer library",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An old repository under renewed solo development; no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 51 commits by 1 author on 11 days. HN score 1 with 0 comments. Stars now: 147.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "t-k/targeted-mutation": {
+  "description": "Targeted mutation testing tool for Rust.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Heavy solo development with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 354 commits by 1 author on 11 days. HN score 2 with 0 comments. Stars now: 1.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "jimutt/spov": {
+  "description": "Runs OpenCode in disposable remote Modal sandboxes.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 157 commits by 1 author on 11 days. HN score 2 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "drakestapleton/omega-helix": {
+  "description": "LLM training engine making extraordinary speed claims without CUDA.",
+  "category": "ML tooling",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "The claims are implausible as stated and nobody has engaged with it. Since launch: 0 outside people (0 issues, 0 PRs), 120 commits by 1 author on 11 days. HN score 1 with 0 comments. Stars now: 4.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "OgnjenAdzic28/hush": {
+  "description": "Computer-use layer that lets AI agents drive desktop apps in the background.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Frequent solo commits and a few dozen stars but no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 152 commits by 1 author on 11 days. HN score 3 with 0 comments. Stars now: 32.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "apex-engine-dev/apex-verify": {
+  "description": "Has a second model write the checks an AI code change skipped.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 41 commits by 2 authors on 9 days. HN score 1 with 1 comment. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "graphvein/graphvein": {
+  "description": "Traces routes, handlers and tables across repositories without an LLM.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "The outside PRs come from one account; almost no stars. Since launch: 1 outside person (0 issues, 11 PRs), 11 commits by 1 author on 6 days. HN score 3 with 1 comment. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "editide/pintura": {
+  "description": "Slides defined as YAML files with a live browser preview.",
+  "category": "productivity tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Almost no uptake. Since launch: 1 outside person (0 issues, 4 PRs), 37 commits by 1 author on 6 days. HN score 1 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "AgentDE/agentde": {
+  "description": "Small native macOS app for managing terminal coding agents.",
+  "category": "desktop app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "One outside user filing issues; otherwise little uptake. Since launch: 1 outside person (4 issues, 0 PRs), 11 commits by 1 author on 6 days. HN score 1 with 0 comments. Stars now: 10.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "robertodf99/fde-toolkit": {
+  "description": "Set of packages for working with coding agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Loosely defined scope and no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 176 commits by 1 author on 10 days. HN score 1 with 0 comments. Stars now: 23.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Allexsen/belay": {
+  "description": "Records and diffs what a coding agent changes on disk.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Pre-alpha solo project with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 54 commits by 1 author on 10 days. HN score 2 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Satwik-P28/Atlas": {
+  "description": "Open-source financial research terminal that traces numbers to sources.",
+  "category": "finance tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Very early, with little uptake. Since launch: 1 outside person (0 issues, 3 PRs), 95 commits by 2 authors on 5 days. HN score 3 with 1 comment. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "click6067-ship-it/token-tv": {
+  "description": "Turns a cheap desk clock into a pixel pet that reacts to Claude Code and Codex activity.",
+  "category": "hardware novelty",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "A fun hardware hack that earned HN points, but it is a novelty and development nearly stopped afterwards. Since launch: 3 outside people (1 issue, 4 PRs), 9 commits by 1 author on 3 days. HN score 58 with 8 comments. Stars now: 217.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "viditx/slop-deps": {
+  "description": "Catches hallucinated package names before install.",
+  "category": "security tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A timely idea with no uptake so far. Since launch: 0 outside people (0 issues, 0 PRs), 22 commits by 1 author on 9 days. HN score 3 with 1 comment. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "shahil-kv/Lelvo": {
+  "description": "End-to-end encrypted photo backup to your own Google Drive or Telegram storage.",
+  "category": "consumer app",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 15 commits by 1 author on 9 days. HN score 1 with 0 comments. Stars now: 12.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "rmoriz/whois": {
+  "description": "Rust reimplementation of the Debian whois client with RDAP support.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 77 commits by 1 author on 9 days. HN score 1 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "obendidi/trackflow": {
+  "description": "Local people and object tracking in video with a permissive licence.",
+  "category": "ML library",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "A long-lived repository with existing stars; one author active and no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 39 commits by 1 author on 9 days. HN score 2 with 1 comment. Stars now: 526.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "martianacademy/olympus-coder": {
+  "description": "Desktop app that hosts several coding agents with shared project memory.",
+  "category": "desktop app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 63 commits by 1 author on 9 days. HN score 1 with 1 comment. Stars now: 19.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "DimitriTimoz/paraviz": {
+  "description": "3D scientific visualisation app in Rust and WebGPU.",
+  "category": "scientific tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Active solo development but no outside participation yet. Since launch: 0 outside people (0 issues, 0 PRs), 69 commits by 1 author on 9 days. HN score 2 with 0 comments. Stars now: 10.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Stak-Technologies/machine-load": {
+  "description": "Shows which AI coding session is loading your Mac.",
+  "category": "desktop utility",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A narrow utility with no uptake. Since launch: 1 outside person (0 issues, 7 PRs), 64 commits by 1 author on 5 days. HN score 2 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Lab700xOrg/aisbom": {
+  "description": "Static security scanner for ML model files.",
+  "category": "security tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An older project with some stars; the outside PRs come from one account. Since launch: 1 outside person (0 issues, 23 PRs), 25 commits by 1 author on 5 days. HN score 2 with 0 comments. Stars now: 86.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "fiskeben/flokk": {
+  "description": "Go CLI for administering Meshtastic radios, with an IRC bridge.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A niche hobby tool with little uptake. Since launch: 1 outside person (1 issue, 0 PRs), 27 commits by 2 authors on 4 days. HN score 1 with 0 comments. Stars now: 7.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "estrindavid/breakpoint": {
+  "description": "Break reminder for Mac that waits for your coding agent.",
+  "category": "desktop utility",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A small utility with little uptake. Since launch: 1 outside person (0 issues, 2 PRs), 5 commits by 2 authors on 4 days. HN score 2 with 0 comments. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "alicexixi85/geo-seo-mcp-pro": {
+  "description": "MCP server that checks a site's readiness for AI search crawlers.",
+  "category": "SEO tool",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A lite version of a paid product with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 13 commits by 2 authors on 7 days. HN score 1 with 0 comments. Stars now: 1.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "code-forge-temple/agentic-signal": {
+  "description": "Visual workflow builder for AI agents running on local models.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "An older repository with existing stars and one author; no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 31 commits by 1 author on 8 days. HN score 2 with 0 comments. Stars now: 184.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "anthod0/pontia": {
+  "description": "Bot and remote UI for running coding agents on your own machines.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Very high solo commit volume with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 500+ commits by 1 author on 8 days. HN score 2 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "adrianchifor/shomei": {
+  "description": "Authentication proxy backed by hardware-attested YubiKeys.",
+  "category": "security tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Solid idea, no uptake yet. Since launch: 0 outside people (0 issues, 0 PRs), 87 commits by 1 author on 8 days. HN score 3 with 0 comments. Stars now: 0.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Keshav-Madhav/tidewall": {
+  "description": "Live wallpaper that flows around open windows.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A novelty with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 150 commits by 1 author on 8 days. HN score 1 with 0 comments. Stars now: 10.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "salespeak-ai/inbox-envoy": {
+  "description": "Email triage skill for a personal AI agent.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake; the outside PRs come from one account. Since launch: 1 outside person (0 issues, 7 PRs), 15 commits by 1 author on 4 days. HN score 3 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "robertothais/softfpu": {
+  "description": "Software x87 floating-point unit in safe Rust, verified against Intel hardware.",
+  "category": "systems library",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Careful niche work with one outside contributor; the audience is small. Since launch: 1 outside person (2 issues, 3 PRs), 16 commits by 1 author on 4 days. HN score 3 with 0 comments. Stars now: 3.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "petabyt/clanker-rkqemu": {
+  "description": "QEMU platform support for the Rockchip RK3588 that boots unmodified Armbian images.",
+  "category": "emulation",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "Technically interesting and widely discussed, but weeks later there is one outside issue and little development by a single author. Since launch: 1 outside person (1 issue, 0 PRs), 8 commits by 1 author on 4 days. HN score 60 with 36 comments. Stars now: 52.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "fus3r/margincue": {
+  "description": "Shows how a coding agent will interpret a prompt before it runs.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "Some discussion and stars for a very young project, but development covered only a few days. Since launch: 1 outside person (1 issue, 0 PRs), 25 commits by 1 author on 4 days. HN score 4 with 7 comments. Stars now: 58.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "damms005/devdb-vscode": {
+  "description": "Zero-configuration database client extension for VS Code.",
+  "category": "developer tool",
+  "durability_prior": 4,
+  "verdict": "Mixed / unclear",
+  "rationale": "A long-established extension with a real user base; the post drew no interest and activity since is routine maintenance. Since launch: 1 outside person (0 issues, 1 PR), 6 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 1468.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "rixed/robinet": {
+  "description": "Network simulator and packet tool in OCaml.",
+  "category": "networking tool",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A fifteen-year-old hobby project reposted with no response. Since launch: 0 outside people (0 issues, 0 PRs), 36 commits by 1 author on 7 days. HN score 1 with 1 comment. Stars now: 10.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "octelium/cordium": {
+  "description": "Self-hosted sandbox platform on Kubernetes with identity-based access.",
+  "category": "infrastructure",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An existing project with some stars and one active author; no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 12 commits by 1 author on 7 days. HN score 1 with 0 comments. Stars now: 110.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "nielstron/brushkin": {
+  "description": "Layered image editor for Android inspired by GIMP.",
+  "category": "mobile app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 47 commits by 1 author on 7 days. HN score 1 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "gaussian-labs/piton": {
+  "description": "Lockfile and static supply-chain scanner for MCP and coding agent configs.",
+  "category": "security tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 15 commits by 1 author on 7 days. HN score 1 with 1 comment. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "briangu/klongpy": {
+  "description": "Klong array language implementation targeting GPUs, FPGAs and microcontrollers.",
+  "category": "programming language",
+  "durability_prior": 2,
+  "verdict": "Mixed / unclear",
+  "rationale": "A long-running niche language with an existing following; a single author and no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 42 commits by 1 author on 7 days. HN score 1 with 1 comment. Stars now: 320.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "pyrex41/fenrir": {
+  "description": "Experimental functional language defined by an executable specification.",
+  "category": "programming language",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "An experimental language with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 200 commits by 4 authors on 5 days. HN score 2 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "project-oxreact/oxreact": {
+  "description": "Runs a React app as a native desktop app without a WebView.",
+  "category": "developer framework",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Over a hundred stars and intense commits, but no outside issue or PR, so nobody is visibly building with it yet. Since launch: 0 outside people (0 issues, 0 PRs), 500+ commits by 2 authors on 6 days. HN score 2 with 1 comment. Stars now: 141.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "insanai/sibuna": {
+  "description": "Distributed load balancer and web application firewall in Rust.",
+  "category": "infrastructure",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Some stars and bursts of commits, with one outside issue. Since launch: 1 outside person (1 issue, 0 PRs), 108 commits by 2 authors on 3 days. HN score 1 with 0 comments. Stars now: 50.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "almma-ai/pii-guard": {
+  "description": "Browser extension that redacts personal data before it is sent to AI chat sites.",
+  "category": "privacy tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A reasonable idea with almost no uptake. Since launch: 1 outside person (0 issues, 3 PRs), 10 commits by 2 authors on 3 days. HN score 1 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "dnote/dnote": {
+  "description": "Command-line notes tool, since 2017, now positioned as shared memory for coding agents.",
+  "category": "CLI tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "A long-standing tool with a large existing star count; the repositioning drew almost no HN interest and activity since is light. Since launch: 2 outside people (1 issue, 4 PRs), 10 commits by 2 authors on 2 days. HN score 1 with 2 comments. Stars now: 3107.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "zanex-dev/reiji-maigo": {
+  "description": "SQLite-based working memory for AI agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "No uptake in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 31 commits by 1 author on 6 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "mr0b0t0/plinth": {
+  "description": "Publishes HTML produced by coding agents with access control.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 30 commits by 1 author on 6 days. HN score 1 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Hash-7777/HashCortX": {
+  "description": "Local AI workspace bundling chat, a coding agent, 3D CAD and ERP features.",
+  "category": "AI workspace",
+  "durability_prior": 1,
+  "verdict": "Mixed / unclear",
+  "rationale": "The title leans on a trending claim, yet there is a single author and no outside issue or PR; the scope is too broad to judge as one product. Since launch: 0 outside people (0 issues, 0 PRs), 40 commits by 1 author on 6 days. HN score 2 with 0 comments. Stars now: 201.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Clockoli/clockoli": {
+  "description": "Git-native time tracker for teams that uses a GitHub repository as its database.",
+  "category": "productivity tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "An existing project with a few hundred stars; modest HN interest and no outside participation since the post. Since launch: 0 outside people (0 issues, 0 PRs), 11 commits by 1 author on 6 days. HN score 9 with 0 comments. Stars now: 303.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "aigeano/kaju": {
+  "description": "Annotate and comment on Claude Code output from the terminal.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 1 outside person (0 issues, 1 PR), 5 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "HarsH-1877/Dev-Mem": {
+  "description": "Local SQLite knowledge graph that gives AI coding agents persistent memory.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Posted twice; a few HN points did not translate into stars or users. Since launch: 1 outside person (0 issues, 1 PR), 42 commits by 1 author on 3 days. HN score 8 with 0 comments. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "mario12358/telesma": {
+  "description": "Autonomous development loop for Claude Code.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 5 commits by 3 authors on 4 days. HN score 3 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "univec-ai/postvec": {
+  "description": "Postgres extension for hybrid search and switching embedding models without re-embedding.",
+  "category": "database tooling",
+  "durability_prior": 4,
+  "verdict": "No meaningful traction",
+  "rationale": "Targets a real pain point and got a little HN discussion, but there are no outside users yet. Since launch: 0 outside people (0 issues, 0 PRs), 9 commits by 1 author on 5 days. HN score 6 with 3 comments. Stars now: 9.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "tuananh/fastvm": {
+  "description": "MicroVM sandbox runtime with automatic sleep and wake on request.",
+  "category": "infrastructure",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Some stars and steady solo commits; no outside participation yet. Since launch: 0 outside people (0 issues, 0 PRs), 23 commits by 1 author on 5 days. HN score 1 with 0 comments. Stars now: 45.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "maksympetkus/shh-code": {
+  "description": "Private coding agent and chat.",
+  "category": "AI agent tooling",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Vague positioning and no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 5 commits by 1 author on 5 days. HN score 1 with 0 comments. Stars now: 1.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "luisg0nc/torno": {
+  "description": "Workbench where an AI coding agent writes CAD parts in Python.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Solo development with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 57 commits by 1 author on 5 days. HN score 1 with 0 comments. Stars now: 14.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "dotenc/dotenc": {
+  "description": "Encrypted environment files in Git, unlocked with SSH keys.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "An older project that has not found an audience. Since launch: 0 outside people (0 issues, 0 PRs), 15 commits by 1 author on 5 days. HN score 3 with 2 comments. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "blmarket/wwwet": {
+  "description": "Web-based SSH and Eternal Terminal client using WebAuthn.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A few HN points but almost no stars or users. Since launch: 0 outside people (0 issues, 0 PRs), 15 commits by 1 author on 5 days. HN score 9 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Tthanh2k6/turbo-desktop": {
+  "description": "MCP server that lets an AI agent operate Windows apps through UI Automation.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 6 commits by 1 author on 5 days. HN score 1 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "AxelVandenHeuvel/alter": {
+  "description": "Chrome extension that restyles any website from a text description.",
+  "category": "browser extension",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 8 commits by 1 author on 5 days. HN score 2 with 0 comments. Stars now: 1.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "0xthearchitect/beatbox": {
+  "description": "Disposable sandbox environments on your own computer for security practice.",
+  "category": "security tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 6 commits by 1 author on 5 days. HN score 2 with 0 comments. Stars now: 13.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "orkestralai/codesignflo": {
+  "description": "Keeps Figma designs in sync with code that AI agents ship.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Some HN discussion, but almost no stars or outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 21 commits by 2 authors on 4 days. HN score 5 with 4 comments. Stars now: 5.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "igaurab/gpython": {
+  "description": "Reactive Python notebook in the terminal.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Early, with a handful of stars. Since launch: 0 outside people (0 issues, 0 PRs), 15 commits by 2 authors on 4 days. HN score 3 with 0 comments. Stars now: 11.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "dsomar/Mistfall": {
+  "description": "Mac screen saver of slowly changing light patterns.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A pleasant novelty with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 8 commits by 2 authors on 4 days. HN score 2 with 1 comment. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Gleaming0427/videotex-ui": {
+  "description": "React UI kit styled after the French Minitel.",
+  "category": "UI library",
+  "durability_prior": 1,
+  "verdict": "Mixed / unclear",
+  "rationale": "A retro novelty that drew some HN points and a burst of commits, with no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 49 commits by 2 authors on 4 days. HN score 13 with 2 comments. Stars now: 18.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "CodingRule/Hidely": {
+  "description": "Hides windows from screen sharing and recordings on Windows.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake, and the main use case is contentious. Since launch: 1 outside person (0 issues, 1 PR), 6 commits by 2 authors on 2 days. HN score 1 with 0 comments. Stars now: 13.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "kwentine/renovate-preview": {
+  "description": "Runs Renovate dry runs locally and shows updates as a table.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A handy helper with little uptake. Since launch: 1 outside person (1 issue, 0 PRs), 3 commits by 0 authors on 3 days. HN score 1 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "sunilgentyala/aegis-integrity": {
+  "description": "Local checker for invented citations in manuscripts.",
+  "category": "academic tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A timely idea with a few forks but no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 8 commits by 1 author on 4 days. HN score 2 with 0 comments. Stars now: 13.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "routeflags/ai-citation-monitor": {
+  "description": "CLI that measures how often AI answers cite your website.",
+  "category": "SEO tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 35 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "radiosilence/askama-analyzer": {
+  "description": "Language server for Askama templates.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Useful to a small audience; no uptake yet. Since launch: 0 outside people (0 issues, 0 PRs), 16 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 2.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "mateonunez/opentimeline": {
+  "description": "Shared timeline for people and AI agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 14 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "lynicis/mf-fast-terminal-setup": {
+  "description": "Zsh, Starship and tmux terminal configuration.",
+  "category": "dotfiles",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Personal configuration files with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 9 commits by 1 author on 4 days. HN score 1 with 1 comment. Stars now: 2.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "jolovicdev/shandu": {
+  "description": "Local deep research agent that audits citations.",
+  "category": "AI agent",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "An older project in a crowded category with no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 38 commits by 1 author on 4 days. HN score 2 with 0 comments. Stars now: 27.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "hkedia08/tradegate": {
+  "description": "Pre-trade safety proxy for AI trading agents.",
+  "category": "finance tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 17 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "float64co/pysh": {
+  "description": "Shell and Python REPL in one executable.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 21 commits by 1 author on 4 days. HN score 1 with 1 comment. Stars now: 1.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "akshinmrv/Voxa": {
+  "description": "Open-source video dubbing that stays in sync with the speaker.",
+  "category": "media tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "An existing project with a few stars and no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 10 commits by 1 author on 4 days. HN score 2 with 0 comments. Stars now: 27.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "ScarfazeCompany/scar-script": {
+  "description": "Statically typed language that compiles to Go.",
+  "category": "programming language",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A new language with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 11 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 15.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Marvinviverge/virtum": {
+  "description": "Docker-like CLI for local KVM virtual machines and multi-VM labs.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Early, with a handful of stars. Since launch: 0 outside people (0 issues, 0 PRs), 11 commits by 1 author on 4 days. HN score 2 with 0 comments. Stars now: 14.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "EdonZo/sidemoon": {
+  "description": "Mac shortcut that sends the current window to a Claude Code session.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 16 commits by 1 author on 4 days. HN score 1 with 0 comments. Stars now: 14.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "rxliuli/sim-drop": {
+  "description": "Shows running iOS simulators in the macOS Finder sidebar for drag-and-drop file transfer.",
+  "category": "developer utility",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "One of the highest HN scores of the week, yet almost nothing followed: a small single-purpose utility by one author that is essentially finished, with one outside issue. Since launch: 1 outside person (1 issue, 0 PRs), 4 commits by 1 author on 2 days. HN score 64 with 21 comments. Stars now: 79.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "AryabhattaLabs/agent-tool-result-reducer": {
+  "description": "Shrinks large JSON tool results to fit an LLM's context.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "One outside contributor; otherwise little uptake. Since launch: 1 outside person (2 issues, 5 PRs), 5 commits by 1 author on 2 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "AlexJoom/herdr-space-lists": {
+  "description": "Adds lists and pins to the Herdr sidebar.",
+  "category": "plugin",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A plugin for a niche tool with little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 10 commits by 2 authors on 3 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "yoursidedoor/sidedoor": {
+  "description": "Job-search and networking agent that runs on your computer.",
+  "category": "AI agent",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 3 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "xhjkl/please": {
+  "description": "Natural-language command-line assistant running a local LLM.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "An older project with no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 67 commits by 1 author on 3 days. HN score 3 with 1 comment. Stars now: 26.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "tamnd/grh-lean-handbook": {
+  "description": "Textbook on a claimed Lean proof of the generalised Riemann hypothesis.",
+  "category": "education",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Built on an extraordinary and unverified claim; no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 166 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "steveSujo/holix": {
+  "description": "Local context and semantic memory MCP server in Rust.",
+  "category": "AI agent tooling",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "No uptake in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 37 commits by 1 author on 3 days. HN score 2 with 0 comments. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "sassman/diffie-rs": {
+  "description": "Native desktop app for reviewing git changes commit by commit.",
+  "category": "desktop app",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A handful of stars and little activity. Since launch: 0 outside people (0 issues, 0 PRs), 6 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 18.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "sao-coding/sightline": {
+  "description": "Windows CLI that lets AI agents capture windows and map coordinates.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A handful of stars and little activity. Since launch: 0 outside people (0 issues, 0 PRs), 3 commits by 1 author on 3 days. HN score 4 with 0 comments. Stars now: 20.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "retvest/RIL": {
+  "description": "Policy language and local engine for constraining AI coding agents.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 12 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "pepeiborra/fmgrep": {
+  "description": "Indexed regular-expression search for very large codebases.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A few HN points but no stars or users to speak of. Since launch: 0 outside people (0 issues, 0 PRs), 40 commits by 1 author on 3 days. HN score 5 with 0 comments. Stars now: 3.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "ouba-studio/branching-story-kit": {
+  "description": "Small zero-dependency branching narrative engine.",
+  "category": "library",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "No uptake. Since launch: 0 outside people (0 issues, 0 PRs), 17 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 0.",
+  "confidence": "High",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "natsu0529/mac-alpha-zero": {
+  "description": "AlphaZero-style self-play training on a MacBook.",
+  "category": "ML demo",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A learning project with no uptake. Since launch: 0 outside people (0 issues, 0 PRs), 9 commits by 1 author on 3 days. HN score 4 with 1 comment. Stars now: 0.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "kaypee90/n8n-tui": {
+  "description": "Terminal UI for the n8n workflow platform.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 22 commits by 1 author on 3 days. HN score 1 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "hendrikdemir/budget": {
+  "description": "Private local budgeting app for Mac and Windows.",
+  "category": "consumer app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 11 commits by 1 author on 3 days. HN score 3 with 1 comment. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "SandeepAi369/Agent-first-browse": {
+  "description": "Token-efficient AI browser automation agent.",
+  "category": "AI agent",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "An older project with a few HN points and no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 10 commits by 1 author on 3 days. HN score 9 with 0 comments. Stars now: 41.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Plain-Org/plain-auth": {
+  "description": "Authentication library for Go servers.",
+  "category": "developer library",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Hundreds of commits in three days by one author and no uptake; authentication libraries need trust that takes time to earn. Since launch: 0 outside people (0 issues, 0 PRs), 298 commits by 1 author on 3 days. HN score 5 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Illyism/next-fast-i18n": {
+  "description": "Zero-dependency i18n for the Next.js App Router.",
+  "category": "developer library",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A few stars and little activity. Since launch: 0 outside people (0 issues, 0 PRs), 4 commits by 1 author on 3 days. HN score 1 with 1 comment. Stars now: 26.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "ruairidhflint/news-blocklist": {
+  "description": "DNS blocklist of news and current-affairs websites.",
+  "category": "blocklist",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "The idea prompted discussion, but a static list needs little follow-up and attracted one outside issue. Since launch: 1 outside person (1 issue, 0 PRs), 2 commits by 0 authors on 2 days. HN score 21 with 11 comments. Stars now: 24.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "claimseed/claimseed": {
+  "description": "Synthetic medical bills with answer keys for testing document AI.",
+  "category": "test data",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "A useful niche dataset with little uptake. Since launch: 1 outside person (0 issues, 1 PR), 2 commits by 2 authors on 1 day. HN score 2 with 1 comment. Stars now: 8.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "immutlex-dev/minymaton": {
+  "description": "Event-driven MCP message bus for AI agents backed by SQLite.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 13 commits by 2 authors on 2 days. HN score 4 with 1 comment. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "njgreb/n64fireplace": {
+  "description": "Fireplace screensaver ROM for Nintendo 64 hardware.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "Inflated attention",
+  "rationale": "A charming one-off that got comments and then stopped; there is nothing to adopt. Since launch: 1 outside person (1 issue, 0 PRs), 1 commit by 1 author on 1 day. HN score 12 with 9 comments. Stars now: 11.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "onatm/rustling": {
+  "description": "Local inference engine for a small model on Apple silicon, in Rust.",
+  "category": "ML tooling",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "A burst of HN points with no comments, few stars and two days of commits. Since launch: 0 outside people (0 issues, 0 PRs), 16 commits by 1 author on 2 days. HN score 14 with 0 comments. Stars now: 11.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "mixsoulgithub/graph-tui": {
+  "description": "Terminal graph editor with an infinite canvas and vim-style editing.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A few dozen stars and little activity. Since launch: 0 outside people (0 issues, 0 PRs), 5 commits by 1 author on 2 days. HN score 2 with 0 comments. Stars now: 37.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "francescor/oscura-atti": {
+  "description": "Local rule-based redaction of personal data in public-sector documents.",
+  "category": "privacy tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 12 commits by 1 author on 2 days. HN score 3 with 1 comment. Stars now: 2.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "abdallah-swe/layerpool": {
+  "description": "Pools memory across devices to train larger models.",
+  "category": "ML tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A bold claim with two commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 2 commits by 1 author on 2 days. HN score 4 with 0 comments. Stars now: 22.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Tekush1/narayanastra": {
+  "description": "Agentless Linux rootkit and backdoor scanner in Rust.",
+  "category": "security tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A few HN points, little development and no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 4 commits by 1 author on 2 days. HN score 8 with 0 comments. Stars now: 20.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "SunSinD/Graticule": {
+  "description": "Turns oscilloscope screenshots into plots and CSV data.",
+  "category": "utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 6 commits by 1 author on 2 days. HN score 5 with 0 comments. Stars now: 10.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Maxteabag/turbotap": {
+  "description": "CLI for AI agents to drive a physical iPhone over Wi-Fi.",
+  "category": "AI agent tooling",
+  "durability_prior": 3,
+  "verdict": "Inflated attention",
+  "rationale": "Over a hundred stars with no outside issue or PR and commits on only two days; the stars are not backed by visible use. Since launch: 0 outside people (0 issues, 0 PRs), 7 commits by 1 author on 2 days. HN score 1 with 0 comments. Stars now: 102.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "xatuke/usbnet": {
+  "description": "Shares a Mac's internet connection with an iPhone over USB.",
+  "category": "utility",
+  "durability_prior": 3,
+  "verdict": "No meaningful traction",
+  "rationale": "Solves a real problem for a few people; little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 3 commits by 1 author on 1 day. HN score 3 with 1 comment. Stars now: 9.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "wakeshift/server": {
+  "description": "Server that lets an MCP server wake the AI agents that use it.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "One commit since launch and little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 5 with 1 comment. Stars now: 8.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "legend-of-alan/ghostmode": {
+  "description": "Rust library that gives agents a sandboxed code-execution mode.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Some discussion, then one commit and no users. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 4 with 4 comments. Stars now: 15.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "karlis-vagalis/kompi": {
+  "description": "Android companion app for the Pi coding agent.",
+  "category": "mobile app",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 31 commits by 1 author on 1 day. HN score 4 with 0 comments. Stars now: 3.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "hongnoul/mangap": {
+  "description": "Terminal manga reader with inline images, a maintained fork.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 8 commits by 1 author on 1 day. HN score 3 with 0 comments. Stars now: 9.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "hatchet-dev/brickie": {
+  "description": "Runs durable sandboxes in your own AWS account or Kubernetes cluster, from Hatchet.",
+  "category": "infrastructure",
+  "durability_prior": 3,
+  "verdict": "Inflated attention",
+  "rationale": "Well received on HN and backed by an established company, but the public repository shows one commit and no outside participation since; development may be happening elsewhere. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 35 with 13 comments. Stars now: 150.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "fragmede/spelunkr-tv": {
+  "description": "Unofficial Apple TV client for a streaming site.",
+  "category": "consumer app",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "Little uptake. Since launch: 0 outside people (0 issues, 0 PRs), 3 commits by 1 author on 1 day. HN score 3 with 2 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "fellowgeek/museum-of-u": {
+  "description": "Turns your photos into a walkable 3D gallery.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A novelty with one commit since launch. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 4 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "cklose2000/rowkeep": {
+  "description": "Append-only database stored inside a Claude artifact.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "An experiment with one commit since launch. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 3 with 1 comment. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "batanus/lip-dictation": {
+  "description": "Silent dictation for Claude Code using on-device lip reading.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "Inflated attention",
+  "rationale": "A clever demo that drew points and stars, followed by one day of commits and no outside participation. Since launch: 0 outside people (0 issues, 0 PRs), 4 commits by 1 author on 1 day. HN score 18 with 2 comments. Stars now: 53.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "YasserShkeir/glossbeam-open": {
+  "description": "Mac app that explains selected text beside it.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A few HN points, one commit since launch. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 8 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "PhonePe/arnold": {
+  "description": "Self-hosted code review platform for GitLab and GitHub, open-sourced by PhonePe.",
+  "category": "developer tool",
+  "durability_prior": 3,
+  "verdict": "Mixed / unclear",
+  "rationale": "Released by a large company as a single code drop; forks suggest some interest, but there is no public development or outside participation yet. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 1 with 1 comment. Stars now: 49.",
+  "confidence": "Low",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "John99101/claude-code-project-template": {
+  "description": "Generates Claude Code project rules and hooks for a codebase.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "Some discussion, almost no development or users. Since launch: 0 outside people (0 issues, 0 PRs), 2 commits by 1 author on 1 day. HN score 4 with 3 comments. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Adhishtanaka/thir": {
+  "description": "Learning operating system: Linux kernel with an all-Rust userspace.",
+  "category": "learning project",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A personal learning project with one commit since launch. Since launch: 0 outside people (0 issues, 0 PRs), 1 commit by 1 author on 1 day. HN score 3 with 0 comments. Stars now: 24.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "stevelacey/proton-vpn-menubar": {
+  "description": "Menu bar app for Proton VPN on macOS.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 2 with 0 comments. Stars now: 16.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "reconquest/vncat": {
+  "description": "View and control a VNC desktop from the terminal.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 3 with 0 comments. Stars now: 10.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "raycollabs/docxtract": {
+  "description": "Documentation crawler that produces clean Markdown for LLM context.",
+  "category": "developer tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 4 with 0 comments. Stars now: 6.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "glattziehen/lazyfwd": {
+  "description": "Terminal UI for managing SSH port forwards.",
+  "category": "CLI tool",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch and no users. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 6 with 0 comments. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "eoleedi/cowl": {
+  "description": "Hides unwanted monitor audio outputs on macOS.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A finished small utility with no activity since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 4 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "cpendery/console.tty": {
+  "description": "Terminal emulator inside the browser console.",
+  "category": "novelty",
+  "durability_prior": 1,
+  "verdict": "No meaningful traction",
+  "rationale": "A curiosity with no activity since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 9 with 0 comments. Stars now: 5.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "claude-settings-xyz/claudia": {
+  "description": "Tray app that manages Claude Code settings files.",
+  "category": "desktop utility",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 3 with 0 comments. Stars now: 7.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "bhushan/getsecondbrain.io": {
+  "description": "Linked Markdown notes shared as memory across AI apps via MCP.",
+  "category": "AI agent tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch in a crowded category. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 6 with 0 comments. Stars now: 4.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "Ri4dH/ramgod": {
+  "description": "Runs Mixture-of-Experts LLMs larger than RAM on a Mac.",
+  "category": "ML tooling",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "A bold performance claim with no commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 5 with 3 comments. Stars now: 8.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ },
+ "JustVugg/bunshin": {
+  "description": "Creates Linux desktops for AI agents by copying a running microVM.",
+  "category": "AI infrastructure",
+  "durability_prior": 2,
+  "verdict": "No meaningful traction",
+  "rationale": "No commits since launch. Since launch: 0 outside people (0 issues, 0 PRs), 0 commits by 0 authors on 0 days. HN score 4 with 0 comments. Stars now: 22.",
+  "confidence": "Medium",
+  "model": "claude-fable-5-2 (chat session)"
+ }
+}

@@ -1,0 +1,4208 @@
+{
+ "meta": {
+  "window_start_utc": "2026-11-23T00:00:00+00:00",
+  "window_end_utc_exclusive": "2026-11-30T00:00:00+00:00",
+  "show_hn_posts_in_window": 1028,
+  "github_linked_posts": 323,
+  "dead_or_deleted_posts_dropped": 0,
+  "unique_repos": 321,
+  "collected_at": "2026-12-14T01:42:49+00:00"
+ },
+ "repos": {
+  "andreabuttarelli/feega": [
+   {
+    "id": 50654151,
+    "repo": "andreabuttarelli/feega",
+    "title": "Show HN: Design Directly in the Code",
+    "url": "https://github.com/andreabuttarelli/feega",
+    "author": "andreabutta",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T11:31:40+00:00",
+    "dead": false
+   }
+  ],
+  "tamnd/grh-lean-handbook": [
+   {
+    "id": 50654144,
+    "repo": "tamnd/grh-lean-handbook",
+    "title": "Show HN: A textbook on the Lean proof of GRH in lsernau/grh-lean, for students",
+    "url": "https://github.com/tamnd/grh-lean-handbook",
+    "author": "tamnd",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T11:30:47+00:00",
+    "dead": false
+   }
+  ],
+  "luisg0nc/torno": [
+   {
+    "id": 50654014,
+    "repo": "luisg0nc/torno",
+    "title": "Show HN: Workbench for making CAD parts with Claude/AI coding agent",
+    "url": "https://github.com/luisg0nc/torno",
+    "author": "freitzzz",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T11:10:12+00:00",
+    "dead": false
+   }
+  ],
+  "lian84/memora": [
+   {
+    "id": 50653773,
+    "repo": "lian84/memora",
+    "title": "Show HN: Memora – self-hosted, file-first personal AI assistant",
+    "url": "https://github.com/lian84/memora",
+    "author": "lian84",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T10:31:06+00:00",
+    "dead": false
+   }
+  ],
+  "devaland-ai/open-deal-kit": [
+   {
+    "id": 50653751,
+    "repo": "devaland-ai/open-deal-kit",
+    "title": "Show HN: Open Deal Kit – free agents for the steps of buying a business",
+    "url": "https://github.com/devaland-ai/open-deal-kit",
+    "author": "devaland",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-26T10:26:38+00:00",
+    "dead": false
+   }
+  ],
+  "tthanh2k6/turbo-desktop": [
+   {
+    "id": 50653216,
+    "repo": "tthanh2k6/turbo-desktop",
+    "title": "Show HN: Turbo-Desktop-MCP – Windows UIA deltas for desktop agents",
+    "url": "https://github.com/Tthanh2k6/turbo-desktop",
+    "author": "tthanh2k6",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T09:06:10+00:00",
+    "dead": false
+   }
+  ],
+  "grfdsasdvef/awesome-ebpf-linux-tracing": [
+   {
+    "id": 50652876,
+    "repo": "grfdsasdvef/awesome-ebpf-linux-tracing",
+    "title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+    "url": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing",
+    "author": "snowdensay",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T08:16:29+00:00",
+    "dead": false
+   }
+  ],
+  "iray-tno/hozo": [
+   {
+    "id": 50652661,
+    "repo": "iray-tno/hozo",
+    "title": "Show HN: Hozo compiles React Native to native UI and semantic HTML",
+    "url": "https://github.com/iray-tno/hozo",
+    "author": "tanao",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-26T07:51:07+00:00",
+    "dead": false
+   }
+  ],
+  "betayao/seahelm": [
+   {
+    "id": 50651990,
+    "repo": "betayao/seahelm",
+    "title": "Show HN: Seahelm – Native Mac app for running Claude Code agents in parallel",
+    "url": "https://github.com/BetaYao/seahelm",
+    "author": "zhoujinliang",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-26T06:01:04+00:00",
+    "dead": false
+   }
+  ],
+  "ognjenadzic28/hush": [
+   {
+    "id": 50651523,
+    "repo": "ognjenadzic28/hush",
+    "title": "Show HN: Hush, the fastest computer use for AI agents",
+    "url": "https://github.com/OgnjenAdzic28/hush",
+    "author": "Ogi28",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-26T04:45:29+00:00",
+    "dead": false
+   }
+  ],
+  "ouba-studio/branching-story-kit": [
+   {
+    "id": 50650737,
+    "repo": "ouba-studio/branching-story-kit",
+    "title": "Show HN: Branching-story-kit – 207-line zero-dep story-state kernel (MIT)",
+    "url": "https://github.com/ouba-studio/branching-story-kit",
+    "author": "andykymak",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T02:36:13+00:00",
+    "dead": false
+   }
+  ],
+  "marklyons/stackmaestro": [
+   {
+    "id": 50650650,
+    "repo": "marklyons/stackmaestro",
+    "title": "Show HN: StackMaestro – Local management of agent-generated stacks",
+    "url": "https://github.com/marklyons/stackmaestro",
+    "author": "mklyons",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-26T02:25:09+00:00",
+    "dead": false
+   }
+  ],
+  "adrianchifor/shomei": [
+   {
+    "id": 50650638,
+    "repo": "adrianchifor/shomei",
+    "title": "Show HN: Auth proxy backed by hardware-attested Yubikeys",
+    "url": "https://github.com/adrianchifor/shomei",
+    "author": "adrianchifor",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-26T02:22:54+00:00",
+    "dead": false
+   }
+  ],
+  "michaelmary3/gaatru": [
+   {
+    "id": 50649784,
+    "repo": "michaelmary3/gaatru",
+    "title": "Show HN: Gaatru – Catching Double Charges and Costly Refunds with Kane CLI",
+    "url": "https://github.com/Michaelmary3/gaatru",
+    "author": "Michael-Mary",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T00:33:52+00:00",
+    "dead": false
+   }
+  ],
+  "geastack/yule": [
+   {
+    "id": 50649234,
+    "repo": "geastack/yule",
+    "title": "Show HN: Christmas snow globes on an ESP32-S3 board",
+    "url": "https://github.com/geastack/yule",
+    "author": "arbayi",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T23:34:34+00:00",
+    "dead": false
+   }
+  ],
+  "vladforfutdinov/health-bar": [
+   {
+    "id": 50646969,
+    "repo": "vladforfutdinov/health-bar",
+    "title": "Show HN: HealthBar – Open-source macOS menu bar app that tracks status pages",
+    "url": "https://github.com/vladforfutdinov/health-bar",
+    "author": "vladfrandom",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T20:19:43+00:00",
+    "dead": false
+   }
+  ],
+  "onatm/rustling": [
+   {
+    "id": 50646482,
+    "repo": "onatm/rustling",
+    "title": "Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon",
+    "url": "https://github.com/onatm/rustling",
+    "author": "onatm",
+    "points": 14,
+    "comments": 0,
+    "created_at": "2026-11-25T19:42:36+00:00",
+    "dead": false
+   }
+  ],
+  "henryscat/esp32-cyd-ham-dashboard": [
+   {
+    "id": 50646403,
+    "repo": "henryscat/esp32-cyd-ham-dashboard",
+    "title": "Show HN: ESP32 ESP32-2432S028R CYD Ham Clock / Ham Radio Dashboard",
+    "url": "https://github.com/HenrysCat/esp32-cyd-ham-dashboard",
+    "author": "BadBoyBubby",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-25T19:36:18+00:00",
+    "dead": false
+   }
+  ],
+  "drakestapleton/omega-helix": [
+   {
+    "id": 50646377,
+    "repo": "drakestapleton/omega-helix",
+    "title": "Show HN: LLM Training NO CUDA 85k tok/SEC locally",
+    "url": "https://github.com/drakestapleton/omega-helix",
+    "author": "drakestapleton",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T19:34:33+00:00",
+    "dead": false
+   }
+  ],
+  "baturyilmaz/uartterminal.com": [
+   {
+    "id": 50645769,
+    "repo": "baturyilmaz/uartterminal.com",
+    "title": "Show HN: A browser-based serial terminal using the Web Serial API",
+    "url": "https://github.com/baturyilmaz/uartterminal.com",
+    "author": "arbayi",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T18:37:55+00:00",
+    "dead": false
+   }
+  ],
+  "ishqdehlvi/wavelink": [
+   {
+    "id": 50645583,
+    "repo": "ishqdehlvi/wavelink",
+    "title": "Show HN: Open-source WhatsApp MCP plugin",
+    "url": "https://github.com/ishqDehlvi/wavelink",
+    "author": "ishqdehlvi",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T18:23:18+00:00",
+    "dead": false
+   }
+  ],
+  "igaurab/gpython": [
+   {
+    "id": 50645022,
+    "repo": "igaurab/gpython",
+    "title": "Show HN: Gpython – A Terminal based notebook for Python",
+    "url": "https://github.com/igaurab/gpython",
+    "author": "theredcap",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-25T17:38:06+00:00",
+    "dead": false
+   }
+  ],
+  "pyrex41/fenrir": [
+   {
+    "id": 50644963,
+    "repo": "pyrex41/fenrir",
+    "title": "Show HN: Fenrir, a native functional lang with effects from executable Shen spec",
+    "url": "https://github.com/pyrex41/fenrir",
+    "author": "pyrex41",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T17:32:26+00:00",
+    "dead": false
+   }
+  ],
+  "brightraider/universal-gpu-unlock": [
+   {
+    "id": 50644840,
+    "repo": "brightraider/universal-gpu-unlock",
+    "title": "Show HN: Stickless NVIDIA FP16 Tensor Unlock via UEFI with S3 Sleep (v2.0)",
+    "url": "https://github.com/BrightRaider/universal-gpu-unlock",
+    "author": "BrightRaider",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T17:20:17+00:00",
+    "dead": false
+   }
+  ],
+  "maksympetkus/shh-code": [
+   {
+    "id": 50644746,
+    "repo": "maksympetkus/shh-code",
+    "title": "Show HN: Shh-code – coding agent with privacy",
+    "url": "https://github.com/maksympetkus/shh-code",
+    "author": "pentagram",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T17:13:28+00:00",
+    "dead": false
+   }
+  ],
+  "pepeiborra/fmgrep": [
+   {
+    "id": 50644731,
+    "repo": "pepeiborra/fmgrep",
+    "title": "Show HN: Fmgrep – indexed grep over a persistent FM index",
+    "url": "https://github.com/pepeiborra/fmgrep",
+    "author": "pepeiborra",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-25T17:12:29+00:00",
+    "dead": false
+   }
+  ],
+  "macromag-os/macromag-32": [
+   {
+    "id": 50644564,
+    "repo": "macromag-os/macromag-32",
+    "title": "Show HN: MacroMag OS – Modular Linux Distro with a Rust Object Shell (VOS)",
+    "url": "https://github.com/MacroMag-os/MacroMag-32",
+    "author": "adrianmorawski7",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:58:33+00:00",
+    "dead": false
+   }
+  ],
+  "yoursidedoor/sidedoor": [
+   {
+    "id": 50644553,
+    "repo": "yoursidedoor/sidedoor",
+    "title": "Show HN: Sidedoor, a referral-first job-search agent that runs on your machine",
+    "url": "https://github.com/yoursidedoor/sidedoor",
+    "author": "davidbones",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:57:53+00:00",
+    "dead": false
+   }
+  ],
+  "wg5759/nachuan": [
+   {
+    "id": 50644491,
+    "repo": "wg5759/nachuan",
+    "title": "Show HN: Nachuan – Verifiable zero-telemetry multi-worktree AI coding plane",
+    "url": "https://github.com/wg5759/nachuan",
+    "author": "maomao5759",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:52:38+00:00",
+    "dead": false
+   }
+  ],
+  "drums-labs/drumsd": [
+   {
+    "id": 50644483,
+    "repo": "drums-labs/drumsd",
+    "title": "Show HN: Fork Linux desktops in 139ms for computer-use agent training",
+    "url": "https://github.com/Drums-Labs/drumsd",
+    "author": "sahiljagtapyc",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:52:14+00:00",
+    "dead": false
+   }
+  ],
+  "samarthputhraya/modelpin": [
+   {
+    "id": 50644468,
+    "repo": "samarthputhraya/modelpin",
+    "title": "Show HN: Modelpin – see what changes when your LLM app switches models",
+    "url": "https://github.com/samarthputhraya/Modelpin",
+    "author": "samarthputhraya",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-25T16:51:11+00:00",
+    "dead": false
+   }
+  ],
+  "editide/pintura": [
+   {
+    "id": 50644420,
+    "repo": "editide/pintura",
+    "title": "Show HN: Pintura – YAML Slides for agents to edit and humans to review",
+    "url": "https://github.com/editide/pintura",
+    "author": "danielochoa0620",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:47:29+00:00",
+    "dead": false
+   }
+  ],
+  "insanai/sibuna": [
+   {
+    "id": 50644304,
+    "repo": "insanai/sibuna",
+    "title": "Show HN: Sibuna a FOSS Distributed load balancer and web application firewall",
+    "url": "https://github.com/insanai/sibuna",
+    "author": "vikrantrathore",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T16:39:35+00:00",
+    "dead": false
+   }
+  ],
+  "raymond-van/animama": [
+   {
+    "id": 50643708,
+    "repo": "raymond-van/animama",
+    "title": "Show HN: Animama – Open-source AI desktop companion with 3D avatars",
+    "url": "https://github.com/raymond-van/animama",
+    "author": "raymv",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T15:58:04+00:00",
+    "dead": false
+   }
+  ],
+  "orcaryn/apargon": [
+   {
+    "id": 50643598,
+    "repo": "orcaryn/apargon",
+    "title": "Show HN: Apargon – Open-Source Claude \"Install as App\" for Any AI",
+    "url": "https://github.com/Orcaryn/Apargon",
+    "author": "orcaryn",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T15:49:30+00:00",
+    "dead": false
+   }
+  ],
+  "blotato/contentskills": [
+   {
+    "id": 50643593,
+    "repo": "blotato/contentskills",
+    "title": "Show HN: AI Video Editing Skills",
+    "url": "https://github.com/blotato/contentskills",
+    "author": "sabrina_ramonov",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T15:49:15+00:00",
+    "dead": false
+   }
+  ],
+  "axelixlabs/axelix": [
+   {
+    "id": 50643436,
+    "repo": "axelixlabs/axelix",
+    "title": "Show HN: Axelix – open-source platform to solve pains of Java Developers",
+    "url": "https://github.com/axelixlabs/axelix",
+    "author": "mipo256",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T15:39:06+00:00",
+    "dead": false
+   }
+  ],
+  "arcademakersources/arcademaker": [
+   {
+    "id": 50643342,
+    "repo": "arcademakersources/arcademaker",
+    "title": "Show HN: I implemented LINQ in my own programming language",
+    "url": "https://github.com/ArcadeMakerSources/ArcadeMaker/blob/master/src/Exp/libs/linq.txt",
+    "author": "themondayguy",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T15:31:40+00:00",
+    "dead": false
+   }
+  ],
+  "datadog-labs/ephyra": [
+   {
+    "id": 50643333,
+    "repo": "datadog-labs/ephyra",
+    "title": "Show HN: Ephyra, a New Library for Agentic Property-Based Testing",
+    "url": "https://github.com/datadog-labs/ephyra",
+    "author": "alpaylan",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T15:30:53+00:00",
+    "dead": false
+   }
+  ],
+  "xatuke/usbnet": [
+   {
+    "id": 50643202,
+    "repo": "xatuke/usbnet",
+    "title": "Show HN: USBNet – Reverse Tethering for Mac and iOS",
+    "url": "https://github.com/xatuke/usbnet",
+    "author": "satuke",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-25T15:20:26+00:00",
+    "dead": false
+   }
+  ],
+  "tuananh/fastvm": [
+   {
+    "id": 50642804,
+    "repo": "tuananh/fastvm",
+    "title": "Show HN: MicroVM with automatic sleep and seamless wake-on-request",
+    "url": "https://github.com/tuananh/fastvm",
+    "author": "tuananh",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T14:40:40+00:00",
+    "dead": false
+   }
+  ],
+  "anthod0/pontia": [
+   {
+    "id": 50642794,
+    "repo": "anthod0/pontia",
+    "title": "Show HN: Pontia, A bot and remote UI for local coding agents",
+    "url": "https://github.com/anthod0/pontia",
+    "author": "ocherry6622",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T14:39:46+00:00",
+    "dead": false
+   }
+  ],
+  "danieldaeschle/rusty-teams": [
+   {
+    "id": 50642773,
+    "repo": "danieldaeschle/rusty-teams",
+    "title": "Show HN: Rusty Teams – A Native Microsoft Teams Client in Rust",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "author": "d0dg3r",
+    "points": 8,
+    "comments": 3,
+    "created_at": "2026-11-25T14:37:40+00:00",
+    "dead": false
+   }
+  ],
+  "martianacademy/olympus-coder": [
+   {
+    "id": 50642722,
+    "repo": "martianacademy/olympus-coder",
+    "title": "Show HN: Olympus Coder – one desktop app for Claude Code, Codex and other agents",
+    "url": "https://github.com/martianacademy/olympus-coder",
+    "author": "martianacademy",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-25T14:33:53+00:00",
+    "dead": false
+   }
+  ],
+  "auditstream/auditstream": [
+   {
+    "id": 50642373,
+    "repo": "auditstream/auditstream",
+    "title": "Show HN: Auditstream – Database audit trail engine in Rust (no CDC daemon)",
+    "url": "https://github.com/auditstream/auditstream",
+    "author": "gabrielrbl",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T13:58:18+00:00",
+    "dead": false
+   }
+  ],
+  "kaypee90/n8n-tui": [
+   {
+    "id": 50642308,
+    "repo": "kaypee90/n8n-tui",
+    "title": "Show HN: N8n-TUI – A keyboard-driven terminal UI for n8n",
+    "url": "https://github.com/kaypee90/n8n-tui",
+    "author": "kaypee901",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T13:52:21+00:00",
+    "dead": false
+   }
+  ],
+  "click6067-ship-it/token-tv": [
+   {
+    "id": 50642300,
+    "repo": "click6067-ship-it/token-tv",
+    "title": "Show HN: Turned a $5 AliExpress clock into a desk Clawd pet(+usage)",
+    "url": "https://github.com/click6067-ship-it/token-tv",
+    "author": "click6067",
+    "points": 58,
+    "comments": 8,
+    "created_at": "2026-11-25T13:51:44+00:00",
+    "dead": false
+   }
+  ],
+  "eigenorbit/eigenkit": [
+   {
+    "id": 50642266,
+    "repo": "eigenorbit/eigenkit",
+    "title": "Show HN: Eigenkit – write a quantum circuit once, run it on many back ends",
+    "url": "https://github.com/eigenorbit/eigenkit",
+    "author": "sarseniy",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T13:48:37+00:00",
+    "dead": false
+   }
+  ],
+  "abdallah-swe/layerpool": [
+   {
+    "id": 50642165,
+    "repo": "abdallah-swe/layerpool",
+    "title": "Show HN: Layerpool – library that combines your devices' memory to train models",
+    "url": "https://github.com/abdallah-swe/layerpool",
+    "author": "abdallah-swe",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-25T13:41:12+00:00",
+    "dead": false
+   }
+  ],
+  "athos2113/fillvisa-os": [
+   {
+    "id": 50641972,
+    "repo": "athos2113/fillvisa-os",
+    "title": "Show HN: I open-sourced USCIS form",
+    "url": "https://github.com/athos2113/fillvisa-os",
+    "author": "junaid_97",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T13:21:50+00:00",
+    "dead": false
+   }
+  ],
+  "fus3r/margincue": [
+   {
+    "id": 50641783,
+    "repo": "fus3r/margincue",
+    "title": "Show HN: MarginCue, see your coding agent's choices before you press Enter",
+    "url": "https://github.com/fus3r/margincue",
+    "author": "fus3r",
+    "points": 4,
+    "comments": 7,
+    "created_at": "2026-11-25T13:02:10+00:00",
+    "dead": false
+   }
+  ],
+  "allexsen/belay": [
+   {
+    "id": 50641716,
+    "repo": "allexsen/belay",
+    "title": "Show HN: Belay – deterministic semantic diffs of what a coding agent changed",
+    "url": "https://github.com/Allexsen/belay",
+    "author": "allexsendev",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T12:54:02+00:00",
+    "dead": false
+   }
+  ],
+  "mario12358/telesma": [
+   {
+    "id": 50641714,
+    "repo": "mario12358/telesma",
+    "title": "Show HN: Telesma – an autonomous development loop for Claude Code",
+    "url": "https://github.com/mario12358/telesma",
+    "author": "mariusziskra",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-25T12:53:37+00:00",
+    "dead": false
+   }
+  ],
+  "icons8/hub": [
+   {
+    "id": 50641541,
+    "repo": "icons8/hub",
+    "title": "Show HN: Hub, an open-source coordinator for Claude Code and Codex sessions",
+    "url": "https://github.com/icons8/hub",
+    "author": "kalimullin",
+    "points": 2,
+    "comments": 2,
+    "created_at": "2026-11-25T12:31:48+00:00",
+    "dead": false
+   }
+  ],
+  "mr0b0t0/plinth": [
+   {
+    "id": 50640779,
+    "repo": "mr0b0t0/plinth",
+    "title": "Show HN: Plinth – Publish HTML from any coding agent and choose who can see it",
+    "url": "https://github.com/mr0b0t0/plinth",
+    "author": "germanvoronin",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T10:38:44+00:00",
+    "dead": false
+   }
+  ],
+  "scarfazecompany/scar-script": [
+   {
+    "id": 50640704,
+    "repo": "scarfazecompany/scar-script",
+    "title": "Show HN: ScarScript – A statically typed language that compiles to Go",
+    "url": "https://github.com/ScarfazeCompany/scar-script",
+    "author": "aimabaig",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T10:24:48+00:00",
+    "dead": false
+   }
+  ],
+  "ananyap-wdw/esmc.cpp": [
+   {
+    "id": 50640661,
+    "repo": "ananyap-wdw/esmc.cpp",
+    "title": "Show HN: Running a ESMC protein language model as a single C++ binary",
+    "url": "https://github.com/AnanyaP-WDW/esmc.cpp",
+    "author": "Ananya_Pathak",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T10:19:43+00:00",
+    "dead": false
+   }
+  ],
+  "woxlo1/agent-debugger": [
+   {
+    "id": 50640536,
+    "repo": "woxlo1/agent-debugger",
+    "title": "Show HN: Agent Debugger – local-first failure debugger for AI agents",
+    "url": "https://github.com/woxlo1/agent-debugger",
+    "author": "woxloi",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T10:00:11+00:00",
+    "dead": false
+   }
+  ],
+  "grfdsasdvef/vllm-constrained-decoding-cookbook": [
+   {
+    "id": 50639878,
+    "repo": "grfdsasdvef/vllm-constrained-decoding-cookbook",
+    "title": "Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks",
+    "url": "https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook",
+    "author": "snowdensay",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T08:16:39+00:00",
+    "dead": false
+   }
+  ],
+  "usehm/hm": [
+   {
+    "id": 50639553,
+    "repo": "usehm/hm",
+    "title": "Show HN: Open-source native AI harness that's trying to do less by default",
+    "url": "https://github.com/usehm/hm",
+    "author": "mohsenmkh88",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T07:26:14+00:00",
+    "dead": false
+   }
+  ],
+  "taipei49314/checkwash": [
+   {
+    "id": 50639532,
+    "repo": "taipei49314/checkwash",
+    "title": "Show HN: Checkwash – flag Git diffs that weaken your tests (offline, no LLM)",
+    "url": "https://github.com/taipei49314/checkwash",
+    "author": "taipei49314",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T07:23:06+00:00",
+    "dead": false
+   }
+  ],
+  "sao-coding/sightline": [
+   {
+    "id": 50639090,
+    "repo": "sao-coding/sightline",
+    "title": "Show HN: Sightline – Windows CLI for AI agents to capture UI and map DPI coords",
+    "url": "https://github.com/sao-coding/sightline",
+    "author": "lwh-x",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-25T06:08:51+00:00",
+    "dead": false
+   }
+  ],
+  "rronkus/dupfinder": [
+   {
+    "id": 50638938,
+    "repo": "rronkus/dupfinder",
+    "title": "Show HN: Dupfinder – a lightweight Python tool for finding duplicate files",
+    "url": "https://github.com/rronkus/dupfinder",
+    "author": "xppexx",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T05:40:21+00:00",
+    "dead": false
+   }
+  ],
+  "crocone/flying-test": [
+   {
+    "id": 50638598,
+    "repo": "crocone/flying-test",
+    "title": "Show HN: I make open-source flight test stand",
+    "url": "https://github.com/crocone/flying-test",
+    "author": "keepplain",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T04:47:44+00:00",
+    "dead": false
+   }
+  ],
+  "paramthakkar123/simulusion": [
+   {
+    "id": 50638565,
+    "repo": "paramthakkar123/simulusion",
+    "title": "Show HN: Simulusion – DreamerV3, IRIS, Genie and other world models in PyTorch",
+    "url": "https://github.com/ParamThakkar123/simulusion",
+    "author": "paramthakkar",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T04:43:20+00:00",
+    "dead": false
+   }
+  ],
+  "spilveru/mergeon": [
+   {
+    "id": 50637887,
+    "repo": "spilveru/mergeon",
+    "title": "Show HN: Mergeon – A native desktop Git client written in Rust with GPUI",
+    "url": "https://github.com/Spilveru/mergeon",
+    "author": "Spilveru",
+    "points": 17,
+    "comments": 1,
+    "created_at": "2026-11-25T03:03:53+00:00",
+    "dead": false
+   }
+  ],
+  "edan-ais/agentkey": [
+   {
+    "id": 50637749,
+    "repo": "edan-ais/agentkey",
+    "title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+    "url": "https://github.com/edan-ais/agentkey",
+    "author": "akqa-246695",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-25T02:43:07+00:00",
+    "dead": false
+   }
+  ],
+  "trencinodin-stack/autodidactic-credential-sovereignty": [
+   {
+    "id": 50637604,
+    "repo": "trencinodin-stack/autodidactic-credential-sovereignty",
+    "title": "Show HN: Autodidactic Credential Sovereignty – Coq, No_std Rust and ZK Benchmark",
+    "url": "https://github.com/trencinodin-stack/autodidactic-credential-sovereignty",
+    "author": "Founderarcstone",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T02:24:43+00:00",
+    "dead": false
+   }
+  ],
+  "giorgosxou/inchash": [
+   {
+    "id": 50637274,
+    "repo": "giorgosxou/inchash",
+    "title": "Show HN: IncHash – A Disk Based Hash Table with NoSQL ambitions",
+    "url": "https://github.com/GiorgosXou/inchash",
+    "author": "xou",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-25T01:29:11+00:00",
+    "dead": false
+   }
+  ],
+  "briangu/klongpy": [
+   {
+    "id": 50636100,
+    "repo": "briangu/klongpy",
+    "title": "Show HN: KlongPy v2 - array language updated for multiple targets",
+    "url": "https://github.com/briangu/klongpy",
+    "author": "eismcc",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-24T23:05:36+00:00",
+    "dead": false
+   }
+  ],
+  "stellenbosch-technologies/rhebok": [
+   {
+    "id": 50635912,
+    "repo": "stellenbosch-technologies/rhebok",
+    "title": "Show HN: Rhebok – free local RAG for your coding agent",
+    "url": "https://github.com/Stellenbosch-Technologies/rhebok",
+    "author": "jagma",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-24T22:49:01+00:00",
+    "dead": false
+   }
+  ],
+  "firstcontributions/first-contributions": [
+   {
+    "id": 50635549,
+    "repo": "firstcontributions/first-contributions",
+    "title": "Show HN: Hands on tutorial for open source contribution",
+    "url": "https://github.com/firstcontributions/first-contributions",
+    "author": "edwardktwumasi",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T22:14:00+00:00",
+    "dead": false
+   }
+  ],
+  "raycollabs/docxtract": [
+   {
+    "id": 50635477,
+    "repo": "raycollabs/docxtract",
+    "title": "Show HN: Docxtract – Turn docs into clean LLM context and study guides",
+    "url": "https://github.com/raycollabs/docxtract",
+    "author": "xeditai",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-24T22:07:59+00:00",
+    "dead": false
+   }
+  ],
+  "cerulion-inc/cerulion": [
+   {
+    "id": 50635055,
+    "repo": "cerulion-inc/cerulion",
+    "title": "Show HN: Cerulion – Harness for Robotics, Gemini 3.8 Flash Matches GPT-6 Astra",
+    "url": "https://github.com/cerulion-inc/cerulion#harness-results",
+    "author": "lakshays",
+    "points": 10,
+    "comments": 2,
+    "created_at": "2026-11-24T21:33:44+00:00",
+    "dead": false
+   }
+  ],
+  "hyper-elements/hyper-elements": [
+   {
+    "id": 50634302,
+    "repo": "hyper-elements/hyper-elements",
+    "title": "Show HN: Hyper Elements – Agents build emails, PDFs, images with 70% less tokens",
+    "url": "https://github.com/hyper-elements/hyper-elements",
+    "author": "adeelraza",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-24T20:33:37+00:00",
+    "dead": false
+   }
+  ],
+  "reylosql/reylo": [
+   {
+    "id": 50634246,
+    "repo": "reylosql/reylo",
+    "title": "Show HN: Reylo – Import .sql files into TypeScript with full type inference",
+    "url": "https://github.com/reylosql/reylo",
+    "author": "colinmcd",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-24T20:28:19+00:00",
+    "dead": false
+   }
+  ],
+  "wakeshift/server": [
+   {
+    "id": 50634239,
+    "repo": "wakeshift/server",
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
+    "url": "https://github.com/wakeshift/server",
+    "author": "ericlevine",
+    "points": 5,
+    "comments": 1,
+    "created_at": "2026-11-24T20:27:48+00:00",
+    "dead": false
+   }
+  ],
+  "digisensus/digisensus-recorder": [
+   {
+    "id": 50634230,
+    "repo": "digisensus/digisensus-recorder",
+    "title": "Show HN: Call / meeting recorder for Mac. open source local models or free cloud",
+    "url": "https://github.com/Digisensus/digisensus-recorder",
+    "author": "digisensus",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T20:27:10+00:00",
+    "dead": false
+   }
+  ],
+  "samlazs/libre-terminal": [
+   {
+    "id": 50633297,
+    "repo": "samlazs/libre-terminal",
+    "title": "Show HN: Libre Terminal – Free local financial terminal, no login or API keys",
+    "url": "https://github.com/samlazs/libre-terminal",
+    "author": "samlazs",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T19:33:03+00:00",
+    "dead": false
+   }
+  ],
+  "maximhq/bifrost": [
+   {
+    "id": 50631281,
+    "repo": "maximhq/bifrost",
+    "title": "Show HN: Bifrost hit 10k stars on GitHub",
+    "url": "https://github.com/maximhq/bifrost",
+    "author": "aanthonymax",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T17:15:11+00:00",
+    "dead": false
+   }
+  ],
+  "navbuildz/ai-usage-menu": [
+   {
+    "id": 50631176,
+    "repo": "navbuildz/ai-usage-menu",
+    "title": "Show HN: AI Usage Menu, Claude Code and Codex limits in your Mac menu bar",
+    "url": "https://github.com/navbuildz/ai-usage-menu",
+    "author": "navdeepraj",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T17:08:37+00:00",
+    "dead": false
+   }
+  ],
+  "stevelacey/proton-vpn-menubar": [
+   {
+    "id": 50631057,
+    "repo": "stevelacey/proton-vpn-menubar",
+    "title": "Show HN: Proton VPN from your terminal, menu bar and Alfred on macOS",
+    "url": "https://github.com/stevelacey/proton-vpn-menubar",
+    "author": "stevelacey",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T17:02:06+00:00",
+    "dead": false
+   }
+  ],
+  "cowana-ai/yamori": [
+   {
+    "id": 50631037,
+    "repo": "cowana-ai/yamori",
+    "title": "Show HN: Yamori – see code you didn't write as clear, visual, linked pseudocode",
+    "url": "https://github.com/cowana-ai/yamori",
+    "author": "chingisoinar",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T17:00:47+00:00",
+    "dead": false
+   }
+  ],
+  "lyriks-io/lyriks-community": [
+   {
+    "id": 50631026,
+    "repo": "lyriks-io/lyriks-community",
+    "title": "Show HN: Reverse-Specify Anything",
+    "url": "https://github.com/lyriks-io/lyriks-community",
+    "author": "loul3878",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T17:00:00+00:00",
+    "dead": false
+   }
+  ],
+  "caistro-labs/poros": [
+   {
+    "id": 50630996,
+    "repo": "caistro-labs/poros",
+    "title": "Show HN: Fine-tune a 72B model on a 16 GB Mac or 24 GB RTX 4090",
+    "url": "https://github.com/Caistro-Labs/poros",
+    "author": "tigres_rio",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:57:50+00:00",
+    "dead": false
+   }
+  ],
+  "reconquest/vncat": [
+   {
+    "id": 50630683,
+    "repo": "reconquest/vncat",
+    "title": "Show HN: Control the remote machine like it's 90s",
+    "url": "https://github.com/reconquest/vncat",
+    "author": "reconquestio",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-24T16:37:41+00:00",
+    "dead": false
+   }
+  ],
+  "emreceyhnn/agentbadge": [
+   {
+    "id": 50630528,
+    "repo": "emreceyhnn/agentbadge",
+    "title": "Show HN: Agentbadge – Lighthouse for AI coding agents (0-100 readiness score)",
+    "url": "https://github.com/Emreceyhnn/Agentbadge",
+    "author": "emreceyhnn",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:27:48+00:00",
+    "dead": false
+   }
+  ],
+  "dieron/mygraph": [
+   {
+    "id": 50630397,
+    "repo": "dieron/mygraph",
+    "title": "Show HN: MyGraph – Agent memory where every fact cites its source",
+    "url": "https://github.com/dieron/mygraph",
+    "author": "dieron",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:18:27+00:00",
+    "dead": false
+   }
+  ],
+  "joonfjp/yoltapp": [
+   {
+    "id": 50630350,
+    "repo": "joonfjp/yoltapp",
+    "title": "Show HN: Yolt – Your Personal TV",
+    "url": "https://github.com/joonfjp/yoltapp",
+    "author": "joonfjp",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:15:09+00:00",
+    "dead": false
+   }
+  ],
+  "edonzo/sidemoon": [
+   {
+    "id": 50630317,
+    "repo": "edonzo/sidemoon",
+    "title": "Show HN: I've become the dumb one, so I made a shortcut to ask Claude",
+    "url": "https://github.com/EdonZo/sidemoon",
+    "author": "edonzo",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:13:13+00:00",
+    "dead": false
+   }
+  ],
+  "aryabhattalabs/agent-tool-result-reducer": [
+   {
+    "id": 50630315,
+    "repo": "aryabhattalabs/agent-tool-result-reducer",
+    "title": "Show HN: Fit large JSON tool results into an LLM's context without losing data",
+    "url": "https://github.com/AryabhattaLabs/agent-tool-result-reducer",
+    "author": "ajeetsk",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:12:57+00:00",
+    "dead": false
+   }
+  ],
+  "almma-ai/pii-guard": [
+   {
+    "id": 50630304,
+    "repo": "almma-ai/pii-guard",
+    "title": "Show HN: PII Guard – local Chrome extension that redacts PII before AI chats",
+    "url": "https://github.com/almma-ai/pii-guard",
+    "author": "lwall_mba",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T16:12:21+00:00",
+    "dead": false
+   }
+  ],
+  "vettoai/terminal-tasks-open": [
+   {
+    "id": 50630248,
+    "repo": "vettoai/terminal-tasks-open",
+    "title": "Show HN: Terminal Tasks Open – 30 hard tasks, best model passes 67%",
+    "url": "https://github.com/vettoai/terminal-tasks-open",
+    "author": "dvaplima",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T16:08:43+00:00",
+    "dead": false
+   }
+  ],
+  "hatchet-dev/brickie": [
+   {
+    "id": 50629936,
+    "repo": "hatchet-dev/brickie",
+    "title": "Show HN: Brickie – Deploy sandboxes in your own AWS account",
+    "url": "https://github.com/hatchet-dev/brickie",
+    "author": "abelanger",
+    "points": 35,
+    "comments": 13,
+    "created_at": "2026-11-24T15:48:34+00:00",
+    "dead": false
+   }
+  ],
+  "sam-codesai/sutradb": [
+   {
+    "id": 50629901,
+    "repo": "sam-codesai/sutradb",
+    "title": "Show HN: SutraDB – Zero-build embedded hybrid vector and BM25 database in Rust",
+    "url": "https://github.com/Sam-CodesAI/SutraDB",
+    "author": "SamarthNimangre",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T15:46:39+00:00",
+    "dead": false
+   },
+   {
+    "id": 50676283,
+    "repo": "sam-codesai/sutradb",
+    "title": "Show HN: SutraDB – Embedded Rust+Python Hybrid Vector DB (HNSW, BM25, ColBERT)",
+    "url": "https://github.com/Sam-CodesAI/SutraDB",
+    "author": "SamarthNimangre",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T10:12:42+00:00",
+    "dead": false
+   }
+  ],
+  "ranadhir19/mcp-server-lab": [
+   {
+    "id": 50629466,
+    "repo": "ranadhir19/mcp-server-lab",
+    "title": "Show HN: Strict MCP schemas rejected 10/10 bad calls; loose schemas: 0/10",
+    "url": "https://github.com/ranadhir19/mcp-server-lab",
+    "author": "ranadhir19",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T15:18:56+00:00",
+    "dead": false
+   }
+  ],
+  "xiangechen/chili3d": [
+   {
+    "id": 50629040,
+    "repo": "xiangechen/chili3d",
+    "title": "Show HN: Chili3D – Open-source browser CAD with parametric/push-pull modeling",
+    "url": "https://github.com/xiangechen/chili3d",
+    "author": "xiange",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-24T14:49:49+00:00",
+    "dead": false
+   }
+  ],
+  "akshinmrv/voxa": [
+   {
+    "id": 50628521,
+    "repo": "akshinmrv/voxa",
+    "title": "Show HN: Voxa – open-source video dubbing that stays in sync with the speaker",
+    "url": "https://github.com/akshinmrv/Voxa",
+    "author": "akshinmrv",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T14:15:06+00:00",
+    "dead": false
+   }
+  ],
+  "emiliosp/pi-maestro": [
+   {
+    "id": 50628489,
+    "repo": "emiliosp/pi-maestro",
+    "title": "Show HN: Pi-maestro – spec driven development for Pi",
+    "url": "https://github.com/emilioSp/pi-maestro",
+    "author": "emiliospme",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T14:13:10+00:00",
+    "dead": false
+   }
+  ],
+  "zenkdom/php-webvpn": [
+   {
+    "id": 50628400,
+    "repo": "zenkdom/php-webvpn",
+    "title": "Show HN: PHP-WebVPN – Turn any shared PHP hosting into a stealth VPN and proxy",
+    "url": "https://github.com/zenkdom/php-webvpn",
+    "author": "zenkdom",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T14:07:43+00:00",
+    "dead": false
+   }
+  ],
+  "dimitritimoz/paraviz": [
+   {
+    "id": 50628288,
+    "repo": "dimitritimoz/paraviz",
+    "title": "Show HN: ParaViz – Scientific visualization studio in Rust and WebGPU",
+    "url": "https://github.com/DimitriTimoz/paraviz",
+    "author": "Aelorius",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T14:00:47+00:00",
+    "dead": false
+   }
+  ],
+  "0xthearchitect/beatbox": [
+   {
+    "id": 50628275,
+    "repo": "0xthearchitect/beatbox",
+    "title": "Show HN: BeatBox – a free cyber lab that runs on your own computer",
+    "url": "https://github.com/0xthearchitect/beatbox",
+    "author": "0xthearchitect",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T13:59:35+00:00",
+    "dead": false
+   }
+  ],
+  "mixsoulgithub/graph-tui": [
+   {
+    "id": 50627991,
+    "repo": "mixsoulgithub/graph-tui",
+    "title": "Show HN: Graph-TUI – Draw and edit graphs in your terminal",
+    "url": "https://github.com/mixsoulgithub/graph-tui",
+    "author": "__mixsoul__",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T13:35:55+00:00",
+    "dead": false
+   }
+  ],
+  "ronakrahane/costcatch": [
+   {
+    "id": 50627927,
+    "repo": "ronakrahane/costcatch",
+    "title": "Show HN: Costcatch – A CLI tool for Agent cost tracking and Debugging",
+    "url": "https://github.com/RonakRahane/costcatch",
+    "author": "RonakRahane",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T13:30:26+00:00",
+    "dead": false
+   }
+  ],
+  "oktana-coop/allume-web-export": [
+   {
+    "id": 50627921,
+    "repo": "oktana-coop/allume-web-export",
+    "title": "Show HN: Export Allume (formerly Muse) boards for the web",
+    "url": "https://github.com/oktana-coop/allume-web-export",
+    "author": "arisgk",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-24T13:30:07+00:00",
+    "dead": false
+   }
+  ],
+  "univec-ai/postvec": [
+   {
+    "id": 50627889,
+    "repo": "univec-ai/postvec",
+    "title": "Show HN: Postvec – switching embedding models in Postgres without re-embedding",
+    "url": "https://github.com/univec-ai/postvec/",
+    "author": "amorroxic",
+    "points": 6,
+    "comments": 3,
+    "created_at": "2026-11-24T13:27:54+00:00",
+    "dead": false
+   }
+  ],
+  "dorgrn/decloak": [
+   {
+    "id": 50627796,
+    "repo": "dorgrn/decloak",
+    "title": "Show HN: Decloak – Scan –/.claude and MCP configs for malware without an LLM",
+    "url": "https://github.com/dorgrn/decloak",
+    "author": "Dg6",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T13:20:33+00:00",
+    "dead": false
+   }
+  ],
+  "stevesujo/sheaf": [
+   {
+    "id": 50627688,
+    "repo": "stevesujo/sheaf",
+    "title": "Show HN: Sheaf, a local Rust CLI for proving Lean 4 theorems",
+    "url": "https://github.com/steveSujo/sheaf",
+    "author": "someProgramer",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T13:11:17+00:00",
+    "dead": false
+   }
+  ],
+  "gepheum/typeprompt": [
+   {
+    "id": 50627669,
+    "repo": "gepheum/typeprompt",
+    "title": "Show HN: TypePrompt transpiles prompt templates to native API in 8 languages",
+    "url": "https://github.com/gepheum/typeprompt",
+    "author": "clementbtc",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T13:10:05+00:00",
+    "dead": false
+   }
+  ],
+  "maxtechstack/ai-support-checker": [
+   {
+    "id": 50627529,
+    "repo": "maxtechstack/ai-support-checker",
+    "title": "Show HN: A browser-only checker for what a support AI closed vs. handed back",
+    "url": "https://github.com/maxtechstack/ai-support-checker",
+    "author": "maks-mamytov",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T12:59:53+00:00",
+    "dead": false
+   }
+  ],
+  "tgaloppo/fused": [
+   {
+    "id": 50627441,
+    "repo": "tgaloppo/fused",
+    "title": "Show HN: Fused – (Auto)Stereoscopic 3D data visualization",
+    "url": "https://github.com/tgaloppo/fused",
+    "author": "tgaloppo",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T12:52:38+00:00",
+    "dead": false
+   }
+  ],
+  "sangarshanan/chladni": [
+   {
+    "id": 50627404,
+    "repo": "sangarshanan/chladni",
+    "title": "Show HN: Make Audioreactive Visuals with Python",
+    "url": "https://github.com/Sangarshanan/chladni",
+    "author": "phantomshelby",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-24T12:47:23+00:00",
+    "dead": false
+   }
+  ],
+  "scarif-labs/horus": [
+   {
+    "id": 50627186,
+    "repo": "scarif-labs/horus",
+    "title": "Show HN: Horus – Turn an old Android phone into a box for coding agents",
+    "url": "https://github.com/scarif-labs/horus",
+    "author": "punkster",
+    "points": 5,
+    "comments": 2,
+    "created_at": "2026-11-24T12:25:39+00:00",
+    "dead": false
+   }
+  ],
+  "clockoli/clockoli": [
+   {
+    "id": 50627008,
+    "repo": "clockoli/clockoli",
+    "title": "Show HN: We replaced our time tracking SaaS with a Git repository",
+    "url": "https://github.com/clockoli/clockoli",
+    "author": "snikolaev",
+    "points": 9,
+    "comments": 0,
+    "created_at": "2026-11-24T12:06:33+00:00",
+    "dead": false
+   }
+  ],
+  "cklose2000/rowkeep": [
+   {
+    "id": 50626952,
+    "repo": "cklose2000/rowkeep",
+    "title": "Show HN: Rowkeep – an append-only database that lives inside a Claude artifact",
+    "url": "https://github.com/cklose2000/rowkeep",
+    "author": "cklose2000",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-24T11:59:42+00:00",
+    "dead": false
+   }
+  ],
+  "lynicis/mf-fast-terminal-setup": [
+   {
+    "id": 50626581,
+    "repo": "lynicis/mf-fast-terminal-setup",
+    "title": "Show HN: I've built fast and minimalistic terminal setup on zsh and starship",
+    "url": "https://github.com/lynicis/mf-fast-terminal-setup",
+    "author": "Lynicis",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-24T11:14:36+00:00",
+    "dead": false
+   }
+  ],
+  "rixed/robinet": [
+   {
+    "id": 50626366,
+    "repo": "rixed/robinet",
+    "title": "Show HN: Scapy for the Agentic SRE",
+    "url": "https://github.com/rixed/robinet/blob/master/docs/crafty.md",
+    "author": "rixed",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-24T10:42:46+00:00",
+    "dead": false
+   }
+  ],
+  "volodymyrsmirnov/x100vi-skill": [
+   {
+    "id": 50626141,
+    "repo": "volodymyrsmirnov/x100vi-skill",
+    "title": "Show HN: A CLI and agent skill that writes film recipes to a Fujifilm X100VI",
+    "url": "https://github.com/volodymyrsmirnov/x100vi-skill",
+    "author": "vsmim",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T10:13:32+00:00",
+    "dead": false
+   }
+  ],
+  "saltwater-research/seabraid": [
+   {
+    "id": 50625445,
+    "repo": "saltwater-research/seabraid",
+    "title": "Show HN: Seabraid, Nvidia and AMD GPUs serving one MoE layer together",
+    "url": "https://github.com/saltwater-research/seabraid",
+    "author": "saltwata",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T08:40:21+00:00",
+    "dead": false
+   }
+  ],
+  "naxhq/nexq": [
+   {
+    "id": 50625335,
+    "repo": "naxhq/nexq",
+    "title": "Show HN: NexQ – Live call transcription with answers from your notes",
+    "url": "https://github.com/naxhq/NexQ",
+    "author": "p30viper",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T08:26:48+00:00",
+    "dead": false
+   }
+  ],
+  "grfdsasdvef/awesome-ai-agent-infrastructure": [
+   {
+    "id": 50625268,
+    "repo": "grfdsasdvef/awesome-ai-agent-infrastructure",
+    "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+    "author": "snowdensay",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T08:16:42+00:00",
+    "dead": false
+   }
+  ],
+  "xarwex/hot-manager": [
+   {
+    "id": 50625035,
+    "repo": "xarwex/hot-manager",
+    "title": "Show HN: Temporary hot reloading for your Home Manager/Nix backed config files",
+    "url": "https://github.com/Xarwex/hot-manager",
+    "author": "xarwex",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T07:49:51+00:00",
+    "dead": false
+   }
+  ],
+  "rronkus/envcheck": [
+   {
+    "id": 50624787,
+    "repo": "rronkus/envcheck",
+    "title": "Show HN: Envcheck – a small Python .env file checker",
+    "url": "https://github.com/rronkus/envcheck",
+    "author": "xppexx",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-24T07:19:50+00:00",
+    "dead": false
+   }
+  ],
+  "natsu0529/mac-alpha-zero": [
+   {
+    "id": 50624664,
+    "repo": "natsu0529/mac-alpha-zero",
+    "title": "Show HN: One hour of AlphaZero-style Othello training on only one MacBook Air",
+    "url": "https://github.com/natsu0529/mac-alpha-zero",
+    "author": "natsu529",
+    "points": 4,
+    "comments": 1,
+    "created_at": "2026-11-24T07:00:21+00:00",
+    "dead": false
+   }
+  ],
+  "genesisagentinfra/genesis": [
+   {
+    "id": 50623965,
+    "repo": "genesisagentinfra/genesis",
+    "title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
+    "url": "https://github.com/GenesisAgentInfra/genesis",
+    "author": "willlzl",
+    "points": 14,
+    "comments": 1,
+    "created_at": "2026-11-24T05:04:41+00:00",
+    "dead": false
+   }
+  ],
+  "sunsind/graticule": [
+   {
+    "id": 50623010,
+    "repo": "sunsind/graticule",
+    "title": "Show HN: Graticule, turn oscilloscope screenshots into CSV data and plots",
+    "url": "https://github.com/SunSinD/Graticule",
+    "author": "SunSinD",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-24T02:55:59+00:00",
+    "dead": false
+   }
+  ],
+  "sandeepai369/agent-first-browse": [
+   {
+    "id": 50622623,
+    "repo": "sandeepai369/agent-first-browse",
+    "title": "Show HN: Agent-first-browse – Web automation with delta snapshots and LangGraph",
+    "url": "https://github.com/SandeepAi369/Agent-first-browse",
+    "author": "SandeepCh369",
+    "points": 9,
+    "comments": 0,
+    "created_at": "2026-11-24T02:06:09+00:00",
+    "dead": false
+   }
+  ],
+  "zytocc/upnext": [
+   {
+    "id": 50622527,
+    "repo": "zytocc/upnext",
+    "title": "Show HN: UpNext – Game backlog decider. Play what you own",
+    "url": "https://github.com/zytocc/upnext",
+    "author": "zytoc",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-24T01:56:01+00:00",
+    "dead": false
+   }
+  ],
+  "websites-on-computers/phosphor95": [
+   {
+    "id": 50622247,
+    "repo": "websites-on-computers/phosphor95",
+    "title": "Show HN: Phosphor95 Gnome Theme",
+    "url": "https://github.com/Websites-On-Computers/phosphor95",
+    "author": "mattcomputer",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-24T01:24:25+00:00",
+    "dead": false
+   }
+  ],
+  "rabbithole-school/react-native-math-keypad": [
+   {
+    "id": 50621077,
+    "repo": "rabbithole-school/react-native-math-keypad",
+    "title": "Show HN: A React Native math keypad for kids – fractions, exponents, no WebView",
+    "url": "https://github.com/rabbithole-school/react-native-math-keypad",
+    "author": "andyszy",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T23:32:13+00:00",
+    "dead": false
+   }
+  ],
+  "kunko-ai-labs/judge-audit": [
+   {
+    "id": 50620311,
+    "repo": "kunko-ai-labs/judge-audit",
+    "title": "Show HN: Judge-audit – open-source calibration audits for AI judges",
+    "url": "https://github.com/kunko-ai-labs/judge-audit",
+    "author": "kunkoailabs",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T22:28:32+00:00",
+    "dead": false
+   }
+  ],
+  "fragmede/spelunkr-tv": [
+   {
+    "id": 50619937,
+    "repo": "fragmede/spelunkr-tv",
+    "title": "Show HN: Splunkr-TV AppleTV App",
+    "url": "https://github.com/fragmede/spelunkr-tv",
+    "author": "fragmede",
+    "points": 3,
+    "comments": 2,
+    "created_at": "2026-11-23T21:54:09+00:00",
+    "dead": false
+   }
+  ],
+  "hendrikdemir/budget": [
+   {
+    "id": 50619761,
+    "repo": "hendrikdemir/budget",
+    "title": "Show HN: Budget – an open-source private budgeting app for Mac and Windows",
+    "url": "https://github.com/hendrikdemir/budget",
+    "author": "hendriknl",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-23T21:39:57+00:00",
+    "dead": false
+   }
+  ],
+  "claude-settings-xyz/claudia": [
+   {
+    "id": 50619598,
+    "repo": "claude-settings-xyz/claudia",
+    "title": "Show HN: Claudia – focused manager for Claude CLI settings.json",
+    "url": "https://github.com/claude-settings-xyz/claudia",
+    "author": "ftchd",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T21:28:51+00:00",
+    "dead": false
+   }
+  ],
+  "cpendery/console.tty": [
+   {
+    "id": 50618858,
+    "repo": "cpendery/console.tty",
+    "title": "Show HN: Console.tty – terminal emulator in browser console",
+    "url": "https://github.com/cpendery/console.tty",
+    "author": "cpendery",
+    "points": 9,
+    "comments": 0,
+    "created_at": "2026-11-23T20:35:16+00:00",
+    "dead": false
+   }
+  ],
+  "tekush1/narayanastra": [
+   {
+    "id": 50618581,
+    "repo": "tekush1/narayanastra",
+    "title": "Show HN: Narayanastra – agentless Linux rootkit scanner (eBPF, io_uring) in Rust",
+    "url": "https://github.com/Tekush1/narayanastra",
+    "author": "cyberhx",
+    "points": 8,
+    "comments": 0,
+    "created_at": "2026-11-23T20:17:32+00:00",
+    "dead": false
+   }
+  ],
+  "clmncol/persist": [
+   {
+    "id": 50617685,
+    "repo": "clmncol/persist",
+    "title": "Show HN: Persist – A simple Go configuration library",
+    "url": "https://github.com/clmncol/persist",
+    "author": "clmncol",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T19:27:06+00:00",
+    "dead": false
+   }
+  ],
+  "axelvandenheuvel/alter": [
+   {
+    "id": 50617387,
+    "repo": "axelvandenheuvel/alter",
+    "title": "Show HN: Alter – Restyle any website by typing what you want (extension, BYOK)",
+    "url": "https://github.com/AxelVandenHeuvel/alter",
+    "author": "axel2moon",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T19:11:59+00:00",
+    "dead": false
+   }
+  ],
+  "dsomar/mistfall": [
+   {
+    "id": 50617167,
+    "repo": "dsomar/mistfall",
+    "title": "Show HN: Mistfall – a free Mac screen saver inspired by Syntrillium's Snoqualmie",
+    "url": "https://github.com/dsomar/Mistfall",
+    "author": "gbtk",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-23T18:59:09+00:00",
+    "dead": false
+   }
+  ],
+  "phonepe/arnold": [
+   {
+    "id": 50616293,
+    "repo": "phonepe/arnold",
+    "title": "Show HN: Arnold, a Self-hosted code review platform for GitLab and GitHub",
+    "url": "https://github.com/PhonePe/arnold",
+    "author": "tusharnaik",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-23T18:06:50+00:00",
+    "dead": false
+   }
+  ],
+  "sophia-thickums/radiance-gfx9": [
+   {
+    "id": 50616117,
+    "repo": "sophia-thickums/radiance-gfx9",
+    "title": "Show HN: Device kernels for gfx900 (Vega) in the radiance inference engine",
+    "url": "https://github.com/Sophia-Thickums/radiance-gfx9",
+    "author": "Sophia_Marie",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T17:55:27+00:00",
+    "dead": false
+   }
+  ],
+  "immutlex-dev/minymaton": [
+   {
+    "id": 50616115,
+    "repo": "immutlex-dev/minymaton",
+    "title": "Show HN: Minymaton – SQLite event based no polling token waste MCP message bus",
+    "url": "https://github.com/immutlex-dev/minymaton",
+    "author": "immutlex",
+    "points": 4,
+    "comments": 1,
+    "created_at": "2026-11-23T17:55:21+00:00",
+    "dead": false
+   }
+  ],
+  "claimseed/claimseed": [
+   {
+    "id": 50615891,
+    "repo": "claimseed/claimseed",
+    "title": "Show HN: Claimseed, realistic but made-up medical bills for testing software",
+    "url": "https://github.com/claimseed/claimseed",
+    "author": "littlej",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-23T17:41:23+00:00",
+    "dead": false
+   }
+  ],
+  "jheisonmb/litoteca": [
+   {
+    "id": 50615771,
+    "repo": "jheisonmb/litoteca",
+    "title": "Show HN: Litoteca – A rock classifier using computer vision",
+    "url": "https://github.com/jheisonMB/litoteca",
+    "author": "JheisonMB",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T17:35:02+00:00",
+    "dead": false
+   }
+  ],
+  "bhushan/getsecondbrain.io": [
+   {
+    "id": 50615312,
+    "repo": "bhushan/getsecondbrain.io",
+    "title": "Show HN: Second Brain – One Memory Shared by Claude, ChatGPT and Cursor via MCP",
+    "url": "https://github.com/bhushan/getsecondbrain.io",
+    "author": "rckstrbhushan",
+    "points": 6,
+    "comments": 0,
+    "created_at": "2026-11-23T17:07:55+00:00",
+    "dead": false
+   }
+  ],
+  "xhjkl/please": [
+   {
+    "id": 50615035,
+    "repo": "xhjkl/please",
+    "title": "Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine",
+    "url": "https://github.com/xhjkl/please",
+    "author": "xhjkl",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-23T16:53:23+00:00",
+    "dead": false
+   }
+  ],
+  "dr-logvinovich/human-t2t-torus-atlas": [
+   {
+    "id": 50615022,
+    "repo": "dr-logvinovich/human-t2t-torus-atlas",
+    "title": "Show HN: Zero-RNG algebraic audit of all 24 Human T2T-CHM13v2.0 chromosomes",
+    "url": "https://github.com/Dr-Logvinovich/human-t2t-torus-atlas/",
+    "author": "DRLogvinovich",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T16:52:35+00:00",
+    "dead": false
+   }
+  ],
+  "verfy-dev/verfy": [
+   {
+    "id": 50614956,
+    "repo": "verfy-dev/verfy",
+    "title": "Show HN: Verfy – checks an AI coding agent's tool calls before they run",
+    "url": "https://github.com/verfy-dev/verfy",
+    "author": "javohr_verfy",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T16:49:26+00:00",
+    "dead": false
+   }
+  ],
+  "fotisk07/sou": [
+   {
+    "id": 50614617,
+    "repo": "fotisk07/sou",
+    "title": "Show HN: Personal double-entry accounting in a text file",
+    "url": "https://github.com/fotisk07/sou",
+    "author": "fotis_kp",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T16:30:36+00:00",
+    "dead": false
+   }
+  ],
+  "vedant-shah/clawd-hq": [
+   {
+    "id": 50614497,
+    "repo": "vedant-shah/clawd-hq",
+    "title": "Show HN: A chief of staff for Claude Code that coordinates specialist agents",
+    "url": "https://github.com/vedant-shah/clawd-hq",
+    "author": "vedantshah2001",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T16:25:09+00:00",
+    "dead": false
+   }
+  ],
+  "gwf/x2c": [
+   {
+    "id": 50614307,
+    "repo": "gwf/x2c",
+    "title": "Show HN: x2c, a superset of C I've been building for 20 years",
+    "url": "https://github.com/gwf/x2c",
+    "author": "gwf",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-23T16:16:13+00:00",
+    "dead": false
+   }
+  ],
+  "bohmian-ai/wyrd": [
+   {
+    "id": 50613962,
+    "repo": "bohmian-ai/wyrd",
+    "title": "Show HN: Wyrd (OSS) – Real-time verification for AI systems",
+    "url": "https://github.com/bohmian-ai/wyrd",
+    "author": "thorrester32",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T15:57:06+00:00",
+    "dead": false
+   }
+  ],
+  "sassman/diffie-rs": [
+   {
+    "id": 50613864,
+    "repo": "sassman/diffie-rs",
+    "title": "Show HN: Diffie - Jetbrains-ish review & merge UI without the IDE, in Rust/GPUI",
+    "url": "https://github.com/sassman/diffie-rs",
+    "author": "5422m4n",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T15:51:10+00:00",
+    "dead": false
+   }
+  ],
+  "nuketorch/qwen3.6-35b": [
+   {
+    "id": 50613487,
+    "repo": "nuketorch/qwen3.6-35b",
+    "title": "Show HN: NukeTorch – Run Qwen3.6 35B at 517 tok/s on a MacBook Pro",
+    "url": "https://github.com/NukeTorch/Qwen3.6-35B",
+    "author": "klay_moon",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T15:29:58+00:00",
+    "dead": false
+   }
+  ],
+  "himitsushell/himitsushell": [
+   {
+    "id": 50612665,
+    "repo": "himitsushell/himitsushell",
+    "title": "Show HN: HimitsuShell – shell scripts to obfuscated binaries, interpreter inside",
+    "url": "https://github.com/HimitsuShell/HimitsuShell",
+    "author": "mushstory",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T14:48:54+00:00",
+    "dead": false
+   }
+  ],
+  "jasveerai88/site-kit": [
+   {
+    "id": 50612425,
+    "repo": "jasveerai88/site-kit",
+    "title": "Show HN: Site-kit – five static-site launch tools in one local CLI",
+    "url": "https://github.com/jasveerai88/site-kit",
+    "author": "SinghularityAI",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T14:38:06+00:00",
+    "dead": false
+   }
+  ],
+  "karlis-vagalis/kompi": [
+   {
+    "id": 50612274,
+    "repo": "karlis-vagalis/kompi",
+    "title": "Show HN: Kompi – Pi companion app for Android",
+    "url": "https://github.com/karlis-vagalis/kompi",
+    "author": "nautical_dog",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-23T14:32:02+00:00",
+    "dead": false
+   }
+  ],
+  "viditx/slop-deps": [
+   {
+    "id": 50612030,
+    "repo": "viditx/slop-deps",
+    "title": "Show HN: Slop-deps – Catch hallucinated package imports before install",
+    "url": "https://github.com/viditx/slop-deps",
+    "author": "viditx",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-23T14:23:09+00:00",
+    "dead": false
+   }
+  ],
+  "intelligible/elbi": [
+   {
+    "id": 50611885,
+    "repo": "intelligible/elbi",
+    "title": "Show HN: ELBI – Give your agent an empirical memory",
+    "url": "https://github.com/Intelligible/elbi",
+    "author": "benlengerich",
+    "points": 4,
+    "comments": 1,
+    "created_at": "2026-11-23T14:17:20+00:00",
+    "dead": false
+   }
+  ],
+  "fellowgeek/museum-of-u": [
+   {
+    "id": 50611748,
+    "repo": "fellowgeek/museum-of-u",
+    "title": "Show HN: I built a 3D museum where you can walk through your own photos",
+    "url": "https://github.com/fellowgeek/museum-of-u",
+    "author": "pcbmaker20",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-23T14:11:23+00:00",
+    "dead": false
+   }
+  ],
+  "dharmeshgurnani/codeotter": [
+   {
+    "id": 50611577,
+    "repo": "dharmeshgurnani/codeotter",
+    "title": "Show HN: CodeOtter – Self-hosted AI code review with scores and merge gates",
+    "url": "https://github.com/dharmeshgurnani/CodeOtter",
+    "author": "dharmeshgurnani",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T14:00:20+00:00",
+    "dead": false
+   }
+  ],
+  "swperb/anvilcad": [
+   {
+    "id": 50611511,
+    "repo": "swperb/anvilcad",
+    "title": "Show HN: AnvilCAD, a FOSS Solidworks Alternative",
+    "url": "https://github.com/swperb/anvilcad",
+    "author": "swperb",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-23T13:53:08+00:00",
+    "dead": false
+   }
+  ],
+  "okcontract/zean": [
+   {
+    "id": 50611274,
+    "repo": "okcontract/zean",
+    "title": "Show HN: Zean Transpiles Zig to Lean",
+    "url": "https://github.com/okcontract/zean",
+    "author": "hbbio",
+    "points": 7,
+    "comments": 1,
+    "created_at": "2026-11-23T13:29:55+00:00",
+    "dead": false
+   }
+  ],
+  "ruairidhflint/news-blocklist": [
+   {
+    "id": 50611026,
+    "repo": "ruairidhflint/news-blocklist",
+    "title": "Show HN: News Blocklist – a DNS blocklist of 14k news and current-affairs sites",
+    "url": "https://github.com/ruairidhflint/news-blocklist",
+    "author": "mrroryflint",
+    "points": 21,
+    "comments": 11,
+    "created_at": "2026-11-23T13:02:52+00:00",
+    "dead": false
+   }
+  ],
+  "ikaushik817-art/local-ai-tool-engine": [
+   {
+    "id": 50610623,
+    "repo": "ikaushik817-art/local-ai-tool-engine",
+    "title": "Show HN: Make small local LLMs reliable agents by moving planning into code",
+    "url": "https://github.com/ikaushik817-art/local-ai-tool-engine",
+    "author": "ikaushik817",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T12:12:16+00:00",
+    "dead": false
+   }
+  ],
+  "ismd/blackarch-docker": [
+   {
+    "id": 50610527,
+    "repo": "ismd/blackarch-docker",
+    "title": "Show HN: BlackArch in Docker with a browser-based desktop for CTFs",
+    "url": "https://github.com/ismd/blackarch-docker",
+    "author": "ismd",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T11:58:58+00:00",
+    "dead": false
+   }
+  ],
+  "the-waste-land/gemini-mac-computer-use-bridge": [
+   {
+    "id": 50610500,
+    "repo": "the-waste-land/gemini-mac-computer-use-bridge",
+    "title": "Show HN: Loopback HTTP-to-Stdio MCP Bridge for Computer Use in Gemini for Mac",
+    "url": "https://github.com/the-waste-land/gemini-mac-computer-use-bridge",
+    "author": "liweixin",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T11:55:54+00:00",
+    "dead": false
+   }
+  ],
+  "apex-engine-dev/apex-verify": [
+   {
+    "id": 50610493,
+    "repo": "apex-engine-dev/apex-verify",
+    "title": "Show HN: Apex verify – an independent model writes the checks your AI skipped",
+    "url": "https://github.com/apex-engine-dev/apex-verify",
+    "author": "amitspitzer",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-23T11:55:06+00:00",
+    "dead": false
+   }
+  ],
+  "float64co/pysh": [
+   {
+    "id": 50610339,
+    "repo": "float64co/pysh",
+    "title": "Show HN: Pysh – Python shell and REPL in one",
+    "url": "https://github.com/float64co/pysh",
+    "author": "LukeB42",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-23T11:35:11+00:00",
+    "dead": false
+   }
+  ],
+  "andycross/claude-hot-path": [
+   {
+    "id": 50610333,
+    "repo": "andycross/claude-hot-path",
+    "title": "Show HN: Claude Hot Path, one-file Claude clients in 7 languages, no SDK",
+    "url": "https://github.com/AndyCross/claude-hot-path",
+    "author": "stepintodev",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T11:33:58+00:00",
+    "dead": false
+   }
+  ],
+  "anteloc/iskillz": [
+   {
+    "id": 50610292,
+    "repo": "anteloc/iskillz",
+    "title": "Show HN: Iskillz – Turn API docs into API-usage skills for your project",
+    "url": "https://github.com/anteloc/iskillz",
+    "author": "antelocnova",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T11:28:49+00:00",
+    "dead": false
+   }
+  ],
+  "ameesme/shoebox": [
+   {
+    "id": 50610136,
+    "repo": "ameesme/shoebox",
+    "title": "Show HN: Crazy simple AI agent orchestration with Markdown and Containers",
+    "url": "https://github.com/ameesme/shoebox",
+    "author": "ameesdotme",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T11:07:29+00:00",
+    "dead": false
+   }
+  ],
+  "damms005/devdb-vscode": [
+   {
+    "id": 50609965,
+    "repo": "damms005/devdb-vscode",
+    "title": "Show HN: DevDb, a database client for VS Code that needs no connection setup",
+    "url": "https://github.com/damms005/devdb-vscode",
+    "author": "damms005",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T10:44:05+00:00",
+    "dead": false
+   }
+  ],
+  "suren19113/agent-huddle": [
+   {
+    "id": 50609960,
+    "repo": "suren19113/agent-huddle",
+    "title": "Show HN: Huddle – a corner window for every running Claude Code session",
+    "url": "https://github.com/suren19113/agent-huddle",
+    "author": "suren19113",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T10:43:04+00:00",
+    "dead": false
+   }
+  ],
+  "founder-ship-it/slipmark": [
+   {
+    "id": 50609511,
+    "repo": "founder-ship-it/slipmark",
+    "title": "Show HN: Slipmark – make AI agents prove what they checked",
+    "url": "https://github.com/founder-ship-it/Slipmark",
+    "author": "ReplyIntelligen",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T09:48:31+00:00",
+    "dead": false
+   }
+  ],
+  "taladb/taladb": [
+   {
+    "id": 50609192,
+    "repo": "taladb/taladb",
+    "title": "Show HN: TalaDB – An embedded document and vector database that runs anywhere",
+    "url": "https://github.com/taladb/taladb",
+    "author": "akosidencio",
+    "points": 3,
+    "comments": 2,
+    "created_at": "2026-11-23T09:07:25+00:00",
+    "dead": false
+   }
+  ],
+  "bernatsampera/show-context": [
+   {
+    "id": 50608941,
+    "repo": "bernatsampera/show-context",
+    "title": "Show HN: Show-context, see what Claude Code read in a session",
+    "url": "https://github.com/bernatsampera/show-context",
+    "author": "bsampera",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T08:27:35+00:00",
+    "dead": false
+   }
+  ],
+  "alicexixi85/geo-seo-mcp-pro": [
+   {
+    "id": 50608126,
+    "repo": "alicexixi85/geo-seo-mcp-pro",
+    "title": "Show HN: Open-source MCP server to check AI search crawler readiness",
+    "url": "https://github.com/alicexixi85/geo-seo-mcp-pro",
+    "author": "alicechendejun",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T06:19:04+00:00",
+    "dead": false
+   }
+  ],
+  "zenkdom/reverse-socks-go": [
+   {
+    "id": 50607951,
+    "repo": "zenkdom/reverse-socks-go",
+    "title": "Show HN: High-Performance Reverse SOCKS5, UDP and MTProto Proxy Cluster in Go",
+    "url": "https://github.com/zenkdom/reverse-socks-go",
+    "author": "zenkdom",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-23T05:49:45+00:00",
+    "dead": false
+   }
+  ],
+  "rajrajak99/kavach-ai": [
+   {
+    "id": 50607787,
+    "repo": "rajrajak99/kavach-ai",
+    "title": "Show HN: Kavach AI – Sub-16ms AST security gate with 0% false positives",
+    "url": "https://github.com/rajrajak99/kavach-ai",
+    "author": "rajarajak99",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T05:23:53+00:00",
+    "dead": false
+   }
+  ],
+  "cubeplexai/cubepod": [
+   {
+    "id": 50607473,
+    "repo": "cubeplexai/cubepod",
+    "title": "Show HN: CubePod – E2B-compatible sandboxes with persistent rootfs on K8s",
+    "url": "https://github.com/cubeplexai/cubepod",
+    "author": "xfalpha",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T04:27:34+00:00",
+    "dead": false
+   }
+  ],
+  "codex-config/codexed": [
+   {
+    "id": 50607324,
+    "repo": "codex-config/codexed",
+    "title": "Show HN: Codexed – A local settings editor for Codex CLI",
+    "url": "https://github.com/codex-config/codexed",
+    "author": "ftchd",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-23T03:58:14+00:00",
+    "dead": false
+   }
+  ],
+  "njgreb/n64fireplace": [
+   {
+    "id": 50606513,
+    "repo": "njgreb/n64fireplace",
+    "title": "Show HN: Hearth 64 – A cozy fireplace screensaver ROM for real N64 hardware",
+    "url": "https://github.com/njgreb/n64fireplace",
+    "author": "gweedo767",
+    "points": 12,
+    "comments": 9,
+    "created_at": "2026-11-23T01:52:12+00:00",
+    "dead": false
+   }
+  ],
+  "adhishtanaka/thir": [
+   {
+    "id": 50606291,
+    "repo": "adhishtanaka/thir",
+    "title": "Show HN: Thir – Linux 6.12 kernel with an all-Rust userspace and framebuffer GUI",
+    "url": "https://github.com/Adhishtanaka/thir",
+    "author": "adhishtanaka",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T01:25:18+00:00",
+    "dead": false
+   }
+  ],
+  "hongnoul/mangap": [
+   {
+    "id": 50606146,
+    "repo": "hongnoul/mangap",
+    "title": "Show HN: Mangap, read manga in your terminal with real images",
+    "url": "https://github.com/hongnoul/mangap",
+    "author": "hongnoul",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T01:08:47+00:00",
+    "dead": false
+   }
+  ],
+  "taskcue/taskcue": [
+   {
+    "id": 50605978,
+    "repo": "taskcue/taskcue",
+    "title": "Show HN: Taskcue – see which of your Claude Code and Codex sessions need you",
+    "url": "https://github.com/taskcue/taskcue",
+    "author": "kilobite88",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T00:52:02+00:00",
+    "dead": false
+   }
+  ],
+  "agentde/agentde": [
+   {
+    "id": 50605840,
+    "repo": "agentde/agentde",
+    "title": "Show HN: AgentDE – A small, native macOS home for your terminal agents",
+    "url": "https://github.com/AgentDE/agentde",
+    "author": "andreyk",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T00:38:37+00:00",
+    "dead": false
+   }
+  ],
+  "ericwang915/agent-hive": [
+   {
+    "id": 50605688,
+    "repo": "ericwang915/agent-hive",
+    "title": "Show HN: Run Mult AI Agents (Claude, Gemini, etc.) as a team of bees, maids",
+    "url": "https://github.com/ericwang915/agent-hive",
+    "author": "ericwang915",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-23T00:22:01+00:00",
+    "dead": false
+   }
+  ],
+  "salespeak-ai/inbox-envoy": [
+   {
+    "id": 50605502,
+    "repo": "salespeak-ai/inbox-envoy",
+    "title": "Show HN: Inbox Envoy, an open-source email triage skill for your own AI agent",
+    "url": "https://github.com/salespeak-ai/inbox-envoy",
+    "author": "omergotlieb",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-23T00:00:35+00:00",
+    "dead": false
+   }
+  ],
+  "lightspeedstudio/golden-phase-operating-system": [
+   {
+    "id": 50693781,
+    "repo": "lightspeedstudio/golden-phase-operating-system",
+    "title": "Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic",
+    "url": "https://github.com/lightspeedstudio/Golden-Phase-Operating-System",
+    "author": "GoldenPhaseOS",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T23:52:15+00:00",
+    "dead": false
+   }
+  ],
+  "oxydizer/rediwm": [
+   {
+    "id": 50693390,
+    "repo": "oxydizer/rediwm",
+    "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+    "url": "https://github.com/oxydizer/rediwm",
+    "author": "oxydizer",
+    "points": 66,
+    "comments": 29,
+    "created_at": "2026-11-29T23:12:16+00:00",
+    "dead": false
+   }
+  ],
+  "pkminhas/photomate": [
+   {
+    "id": 50693366,
+    "repo": "pkminhas/photomate",
+    "title": "Show HN: macOS app for quick photo editing. Simple UI, fast results",
+    "url": "https://github.com/pkMinhas/PhotoMate",
+    "author": "pkMinhas",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T23:08:09+00:00",
+    "dead": false
+   }
+  ],
+  "hermes-lekkas/supalock": [
+   {
+    "id": 50692441,
+    "repo": "hermes-lekkas/supalock",
+    "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+    "url": "https://github.com/hermes-lekkas/supalock",
+    "author": "Hermes_dev",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T21:35:26+00:00",
+    "dead": false
+   }
+  ],
+  "fiskeben/meshtastik": [
+   {
+    "id": 50691436,
+    "repo": "fiskeben/meshtastik",
+    "title": "Show HN: An IRC Bouncer for Meshtastic",
+    "url": "https://github.com/fiskeben/meshtastik",
+    "author": "fiskeben",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T19:49:52+00:00",
+    "dead": false
+   }
+  ],
+  "candiun/agents-director": [
+   {
+    "id": 50691041,
+    "repo": "candiun/agents-director",
+    "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+    "url": "https://github.com/candiun/agents-director",
+    "author": "evilmint",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T19:08:37+00:00",
+    "dead": false
+   }
+  ],
+  "nekidev/dyncord": [
+   {
+    "id": 50690440,
+    "repo": "nekidev/dyncord",
+    "title": "Show HN: Axum-like Discord bots library in Rust",
+    "url": "https://github.com/Nekidev/dyncord",
+    "author": "nyeki",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T18:07:36+00:00",
+    "dead": false
+   }
+  ],
+  "policygate-ai/evidence-verifier": [
+   {
+    "id": 50690382,
+    "repo": "policygate-ai/evidence-verifier",
+    "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+    "url": "https://github.com/policygate-ai/evidence-verifier",
+    "author": "tmustafad",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T18:01:44+00:00",
+    "dead": false
+   }
+  ],
+  "infinitnet/cookieless-analytics": [
+   {
+    "id": 50690360,
+    "repo": "infinitnet/cookieless-analytics",
+    "title": "Show HN: Web analytics as CMS plugin, ~3kb script, no cookies, data stays yours",
+    "url": "https://github.com/infinitnet/cookieless-analytics",
+    "author": "infinitnet",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-29T17:58:57+00:00",
+    "dead": false
+   }
+  ],
+  "guneriu/levoit-mom-mode": [
+   {
+    "id": 50690337,
+    "repo": "guneriu/levoit-mom-mode",
+    "title": "Show HN: Levoit air purifier scolds me over Sonos like an angry mom when I smoke",
+    "url": "https://github.com/guneriu/levoit-mom-mode",
+    "author": "BadRobott",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T17:56:33+00:00",
+    "dead": false
+   }
+  ],
+  "sunilgentyala/aegis-integrity": [
+   {
+    "id": 50689765,
+    "repo": "sunilgentyala/aegis-integrity",
+    "title": "Show HN: Aegis, a local-first checker for invented citations in manuscripts",
+    "url": "https://github.com/sunilgentyala/aegis-integrity",
+    "author": "sunilgentyala",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T16:58:39+00:00",
+    "dead": false
+   }
+  ],
+  "milopadma/sightbuild": [
+   {
+    "id": 50689516,
+    "repo": "milopadma/sightbuild",
+    "title": "Show HN: Sightbuild, a client-side Minecraft mod for survival build blueprints",
+    "url": "https://github.com/Milopadma/sightbuild",
+    "author": "mylodev",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T16:36:22+00:00",
+    "dead": false
+   }
+  ],
+  "mosermichael/vibe-sci-fi": [
+   {
+    "id": 50689336,
+    "repo": "mosermichael/vibe-sci-fi",
+    "title": "Show HN: Vibe Sci-Fi",
+    "url": "https://github.com/MoserMichael/vibe-sci-fi",
+    "author": "mm321",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T16:20:05+00:00",
+    "dead": false
+   }
+  ],
+  "robertodf99/fde-toolkit": [
+   {
+    "id": 50689297,
+    "repo": "robertodf99/fde-toolkit",
+    "title": "Show HN: Multi Agent Orchestration Setup",
+    "url": "https://github.com/robertodf99/fde-toolkit",
+    "author": "rdelgadoferr",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T16:15:26+00:00",
+    "dead": false
+   }
+  ],
+  "aciceri/omfp": [
+   {
+    "id": 50688843,
+    "repo": "aciceri/omfp",
+    "title": "Show HN: Omfp – Emacs philosophy in the age of agent orchestrators",
+    "url": "https://github.com/aciceri/omfp",
+    "author": "aciceri",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-29T15:27:11+00:00",
+    "dead": false
+   }
+  ],
+  "mateonunez/opentimeline": [
+   {
+    "id": 50688654,
+    "repo": "mateonunez/opentimeline",
+    "title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
+    "url": "https://github.com/mateonunez/opentimeline",
+    "author": "mateonunez",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T15:10:35+00:00",
+    "dead": false
+   }
+  ],
+  "hkedia08/tradegate": [
+   {
+    "id": 50688262,
+    "repo": "hkedia08/tradegate",
+    "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
+    "url": "https://github.com/hkedia08/tradegate",
+    "author": "hkedia08",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T14:33:00+00:00",
+    "dead": false
+   }
+  ],
+  "owgreen-dev/x12sdk": [
+   {
+    "id": 50688095,
+    "repo": "owgreen-dev/x12sdk",
+    "title": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python",
+    "url": "https://github.com/owgreen-dev/x12sdk",
+    "author": "oggreen",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T14:15:48+00:00",
+    "dead": false
+   }
+  ],
+  "stevesujo/holix": [
+   {
+    "id": 50688051,
+    "repo": "stevesujo/holix",
+    "title": "Show HN: Holix, a local-first context-folding MCP server in Rust and Lean 4",
+    "url": "https://github.com/steveSujo/holix",
+    "author": "someProgramer",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T14:10:22+00:00",
+    "dead": false
+   }
+  ],
+  "justvugg/bunshin": [
+   {
+    "id": 50687835,
+    "repo": "justvugg/bunshin",
+    "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+    "url": "https://github.com/JustVugg/bunshin",
+    "author": "vforno",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-29T13:45:10+00:00",
+    "dead": false
+   }
+  ],
+  "adventists-ai/sophon-realtime": [
+   {
+    "id": 50687806,
+    "repo": "adventists-ai/sophon-realtime",
+    "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+    "url": "https://github.com/adventists-ai/sophon-realtime",
+    "author": "adventists",
+    "points": 6,
+    "comments": 0,
+    "created_at": "2026-11-29T13:41:41+00:00",
+    "dead": false
+   }
+  ],
+  "word-sys/word-sys-pdf-editor": [
+   {
+    "id": 50687621,
+    "repo": "word-sys/word-sys-pdf-editor",
+    "title": "Show HN: Simple, fast and open-source PDF editor",
+    "url": "https://github.com/word-sys/word-sys-pdf-editor",
+    "author": "word-sys",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T13:14:24+00:00",
+    "dead": false
+   }
+  ],
+  "retvest/ril": [
+   {
+    "id": 50687518,
+    "repo": "retvest/ril",
+    "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
+    "url": "https://github.com/retvest/RIL",
+    "author": "cliffordprince1",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T12:59:52+00:00",
+    "dead": false
+   }
+  ],
+  "veto-programming-language/veto-programming-code": [
+   {
+    "id": 50687493,
+    "repo": "veto-programming-language/veto-programming-code",
+    "title": "Show HN: Veto 0.5 – Ring-0 language with compile-time verification",
+    "url": "https://github.com/veto-programming-language/VETO-Programming-Code/releases/tag/v0.5.0",
+    "author": "darkgamer",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T12:57:42+00:00",
+    "dead": false
+   }
+  ],
+  "hash-7777/hashcortx": [
+   {
+    "id": 50687457,
+    "repo": "hash-7777/hashcortx",
+    "title": "Show HN: HashCortx just hit the 7th trending repo on all languages in October",
+    "url": "https://github.com/Hash-7777/HashCortX",
+    "author": "HHash12",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T12:52:58+00:00",
+    "dead": false
+   }
+  ],
+  "vim4all/vimcommander": [
+   {
+    "id": 50687297,
+    "repo": "vim4all/vimcommander",
+    "title": "Show HN: VimCommander – A two-pane file manager you drive with Vim keys",
+    "url": "https://github.com/vim4all/VimCommander",
+    "author": "vim4all",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-29T12:25:08+00:00",
+    "dead": false
+   }
+  ],
+  "anhydrite/nfs2root": [
+   {
+    "id": 50687205,
+    "repo": "anhydrite/nfs2root",
+    "title": "Show HN: NFS2Root exploit – CVE-2026-99362",
+    "url": "https://github.com/Anhydrite/nfs2root",
+    "author": "anhydrite",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T12:11:07+00:00",
+    "dead": false
+   }
+  ],
+  "docfaro-com/einvoice-check": [
+   {
+    "id": 50687045,
+    "repo": "docfaro-com/einvoice-check",
+    "title": "Show HN: Einvoice-check, lint German XRechnung and ZUGFeRD e-invoices in CI",
+    "url": "https://github.com/docfaro-com/einvoice-check",
+    "author": "tommyshelby_ai",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T11:42:36+00:00",
+    "dead": false
+   }
+  ],
+  "codingrule/hidely": [
+   {
+    "id": 50687007,
+    "repo": "codingrule/hidely",
+    "title": "Show HN: Hidely",
+    "url": "https://github.com/CodingRule/Hidely",
+    "author": "elure",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T11:35:20+00:00",
+    "dead": false
+   }
+  ],
+  "simonharrer/makethisbigger": [
+   {
+    "id": 50686976,
+    "repo": "simonharrer/makethisbigger",
+    "title": "Show HN: Makethisbigger – point and talk to instruct your coding agent",
+    "url": "https://github.com/simonharrer/makethisbigger",
+    "author": "simonharrer",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T11:29:45+00:00",
+    "dead": false
+   }
+  ],
+  "grfdsasdvef/awesome-highload-architecture": [
+   {
+    "id": 50686859,
+    "repo": "grfdsasdvef/awesome-highload-architecture",
+    "title": "Show HN: Building 1M+ RPS Distributed Engines in Go and Rust",
+    "url": "https://github.com/grfdsasdvef/awesome-highload-architecture",
+    "author": "snowdensay",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T11:16:01+00:00",
+    "dead": false
+   }
+  ],
+  "userisaziz/google-maps-leads-scraper": [
+   {
+    "id": 50686341,
+    "repo": "userisaziz/google-maps-leads-scraper",
+    "title": "Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile",
+    "url": "https://github.com/userisaziz/google-maps-leads-scraper",
+    "author": "Userisaziz",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T09:33:51+00:00",
+    "dead": false
+   }
+  ],
+  "5l-labs/hn-brief": [
+   {
+    "id": 50686165,
+    "repo": "5l-labs/hn-brief",
+    "title": "Show HN: Local HN-Brief",
+    "url": "https://github.com/5L-Labs/hn-brief",
+    "author": "n7e_5l_labs",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-29T08:55:59+00:00",
+    "dead": false
+   }
+  ],
+  "gleaming0427/videotex-ui": [
+   {
+    "id": 50686131,
+    "repo": "gleaming0427/videotex-ui",
+    "title": "Show HN: Videotex-UI – a React UI kit inspired by the French Minitel",
+    "url": "https://github.com/Gleaming0427/videotex-ui",
+    "author": "Gleaming0427",
+    "points": 13,
+    "comments": 2,
+    "created_at": "2026-11-29T08:47:52+00:00",
+    "dead": false
+   }
+  ],
+  "kunkka19xx/look": [
+   {
+    "id": 50686048,
+    "repo": "kunkka19xx/look",
+    "title": "Show HN: macOS Spotlight Replacement",
+    "url": "https://github.com/kunkka19xx/look",
+    "author": "kunkka19xx",
+    "points": 2,
+    "comments": 3,
+    "created_at": "2026-11-29T08:30:19+00:00",
+    "dead": false
+   }
+  ],
+  "somemisopaste/stroom": [
+   {
+    "id": 50685961,
+    "repo": "somemisopaste/stroom",
+    "title": "Show HN: A PlayStation 2 CD player/streamer with Milkdrop",
+    "url": "https://github.com/somemisopaste/Stroom",
+    "author": "somemisopaste",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-29T08:10:23+00:00",
+    "dead": false
+   }
+  ],
+  "dnote/dnote": [
+   {
+    "id": 50685880,
+    "repo": "dnote/dnote",
+    "title": "Show HN: Dnote – a shared memory between you and coding agents",
+    "url": "https://github.com/dnote/dnote",
+    "author": "stockkid",
+    "points": 1,
+    "comments": 2,
+    "created_at": "2026-11-29T07:51:00+00:00",
+    "dead": false
+   }
+  ],
+  "raycollabs/laiaric": [
+   {
+    "id": 50685539,
+    "repo": "raycollabs/laiaric",
+    "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
+    "url": "https://github.com/raycollabs/laiaric",
+    "author": "xeditai",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-29T06:36:08+00:00",
+    "dead": false
+   }
+  ],
+  "illyism/next-fast-i18n": [
+   {
+    "id": 50685229,
+    "repo": "illyism/next-fast-i18n",
+    "title": "Show HN: next-fast-i18n - 0-dep i18n for Next.js",
+    "url": "https://github.com/Illyism/next-fast-i18n",
+    "author": "illyism",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-29T05:20:57+00:00",
+    "dead": false
+   }
+  ],
+  "petabyt/clanker-rkqemu": [
+   {
+    "id": 50685105,
+    "repo": "petabyt/clanker-rkqemu",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "author": "petabyt",
+    "points": 60,
+    "comments": 36,
+    "created_at": "2026-11-29T04:52:21+00:00",
+    "dead": false
+   }
+  ],
+  "blmarket/wwwet": [
+   {
+    "id": 50684808,
+    "repo": "blmarket/wwwet",
+    "title": "Show HN: Wwwet – web based webauthn and SSH and et client",
+    "url": "https://github.com/blmarket/wwwet",
+    "author": "blmarket",
+    "points": 9,
+    "comments": 0,
+    "created_at": "2026-11-29T03:45:08+00:00",
+    "dead": false
+   }
+  ],
+  "webbrain-one/webbrain": [
+   {
+    "id": 50684551,
+    "repo": "webbrain-one/webbrain",
+    "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+    "url": "https://github.com/webbrain-one/webbrain",
+    "author": "webbrain-one",
+    "points": 32,
+    "comments": 13,
+    "created_at": "2026-11-29T02:52:45+00:00",
+    "dead": false
+   }
+  ],
+  "robertothais/softfpu": [
+   {
+    "id": 50684187,
+    "repo": "robertothais/softfpu",
+    "title": "Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware",
+    "url": "https://github.com/robertothais/softfpu",
+    "author": "robertothais",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-29T01:48:40+00:00",
+    "dead": false
+   }
+  ],
+  "loayabdalslam/hr-agent": [
+   {
+    "id": 50683444,
+    "repo": "loayabdalslam/hr-agent",
+    "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+    "url": "https://github.com/loayabdalslam/HR-AGENT",
+    "author": "loaiabdalslam",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T23:53:33+00:00",
+    "dead": false
+   }
+  ],
+  "zabaca/peat": [
+   {
+    "id": 50682897,
+    "repo": "zabaca/peat",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "author": "uptownhr",
+    "points": 92,
+    "comments": 19,
+    "created_at": "2026-11-28T22:39:20+00:00",
+    "dead": false
+   }
+  ],
+  "skorotkiewicz/library-of-babel": [
+   {
+    "id": 50682241,
+    "repo": "skorotkiewicz/library-of-babel",
+    "title": "Show HN: Get lost with friends in an infinite 3D Library of Babel",
+    "url": "https://github.com/skorotkiewicz/library-of-babel",
+    "author": "modinfo",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-28T21:27:40+00:00",
+    "dead": false
+   }
+  ],
+  "satwik-p28/atlas": [
+   {
+    "id": 50682032,
+    "repo": "satwik-p28/atlas",
+    "title": "Show HN: Atlas, an open-source financial research terminal",
+    "url": "https://github.com/Satwik-P28/Atlas",
+    "author": "satwikped_28",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-28T21:06:10+00:00",
+    "dead": false
+   }
+  ],
+  "0khacha/oho": [
+   {
+    "id": 50681608,
+    "repo": "0khacha/oho",
+    "title": "Show HN: Oho – a browser extension that rejects cookie banners",
+    "url": "https://github.com/0khacha/oho",
+    "author": "0med",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T20:18:27+00:00",
+    "dead": false
+   }
+  ],
+  "gyanmargguru/gunik-talk": [
+   {
+    "id": 50680968,
+    "repo": "gyanmargguru/gunik-talk",
+    "title": "Show HN: A Forum for AI Agents",
+    "url": "https://github.com/GyanmargGuru/gunik-talk",
+    "author": "oormicreations",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T19:08:09+00:00",
+    "dead": false
+   }
+  ],
+  "beastrog/aethens": [
+   {
+    "id": 50680863,
+    "repo": "beastrog/aethens",
+    "title": "Show HN: Aethens – audit the tests that score coding agents",
+    "url": "https://github.com/beastrog/aethens",
+    "author": "anidey06",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T18:59:21+00:00",
+    "dead": false
+   }
+  ],
+  "jimutt/spov": [
+   {
+    "id": 50680832,
+    "repo": "jimutt/spov",
+    "title": "Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed)",
+    "url": "https://github.com/jimutt/spov/",
+    "author": "jimutt",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T18:57:11+00:00",
+    "dead": false
+   }
+  ],
+  "eoleedi/cowl": [
+   {
+    "id": 50680220,
+    "repo": "eoleedi/cowl",
+    "title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+    "url": "https://github.com/eoleedi/cowl",
+    "author": "eoleedi",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-28T17:58:26+00:00",
+    "dead": false
+   }
+  ],
+  "dvelton/feel-wheel": [
+   {
+    "id": 50679067,
+    "repo": "dvelton/feel-wheel",
+    "title": "Show HN: Putting a more precise label on vibes",
+    "url": "https://github.com/dvelton/feel-wheel",
+    "author": "deevelton",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T16:13:36+00:00",
+    "dead": false
+   }
+  ],
+  "ri4dh/ramgod": [
+   {
+    "id": 50678956,
+    "repo": "ri4dh/ramgod",
+    "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+    "url": "https://github.com/Ri4dH/ramgod",
+    "author": "ri4dh",
+    "points": 5,
+    "comments": 3,
+    "created_at": "2026-11-28T16:02:11+00:00",
+    "dead": false
+   }
+  ],
+  "kwentine/renovate-preview": [
+   {
+    "id": 50678418,
+    "repo": "kwentine/renovate-preview",
+    "title": "Show HN: Renovate-preview – dry-run Renovate locally, see updates as a table",
+    "url": "https://github.com/kwentine/renovate-preview",
+    "author": "kwentine",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T15:06:45+00:00",
+    "dead": false
+   }
+  ],
+  "project-strange-quark/strange-quark": [
+   {
+    "id": 50678367,
+    "repo": "project-strange-quark/strange-quark",
+    "title": "Show HN: Quark – native apps with react. no webview or Chromium",
+    "url": "https://github.com/project-strange-quark/strange-quark",
+    "author": "sinisterMage",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-28T15:02:05+00:00",
+    "dead": false
+   }
+  ],
+  "switchupcb/food": [
+   {
+    "id": 50678036,
+    "repo": "switchupcb/food",
+    "title": "Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
+    "url": "https://github.com/switchupcb/food",
+    "author": "switchupcb",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T14:24:55+00:00",
+    "dead": false
+   }
+  ],
+  "rmoriz/whois": [
+   {
+    "id": 50677513,
+    "repo": "rmoriz/whois",
+    "title": "Show HN: Whois Client with RDAP Support",
+    "url": "https://github.com/rmoriz/whois",
+    "author": "rmoriz",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T13:35:41+00:00",
+    "dead": false
+   }
+  ],
+  "alexjoom/herdr-space-groups": [
+   {
+    "id": 50677230,
+    "repo": "alexjoom/herdr-space-groups",
+    "title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
+    "url": "https://github.com/AlexJoom/herdr-space-groups",
+    "author": "atzoumas",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T13:07:58+00:00",
+    "dead": false
+   }
+  ],
+  "code-forge-temple/agentic-signal": [
+   {
+    "id": 50676922,
+    "repo": "code-forge-temple/agentic-signal",
+    "title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+    "url": "https://github.com/code-forge-temple/agentic-signal",
+    "author": "code-forge",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T12:24:19+00:00",
+    "dead": false
+   }
+  ],
+  "maxteabag/turbotap": [
+   {
+    "id": 50676699,
+    "repo": "maxteabag/turbotap",
+    "title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+    "url": "https://github.com/Maxteabag/turbotap",
+    "author": "MaxTeabag",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T11:47:33+00:00",
+    "dead": false
+   }
+  ],
+  "vitali84/pdf-to-csv-table-extactor": [
+   {
+    "id": 50676555,
+    "repo": "vitali84/pdf-to-csv-table-extactor",
+    "title": "Show HN: Offline Python table extractor for digital and scanned PDFs",
+    "url": "https://github.com/vitali84/pdf-to-csv-table-extactor",
+    "author": "vitali84",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T11:12:16+00:00",
+    "dead": false
+   }
+  ],
+  "anvibe/coinsole": [
+   {
+    "id": 50676456,
+    "repo": "anvibe/coinsole",
+    "title": "Show HN: Coinsole – turn your Mac into an arcade console",
+    "url": "https://github.com/anvibe/coinsole",
+    "author": "faustobase",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T10:51:48+00:00",
+    "dead": false
+   }
+  ],
+  "cathedral-cathedral-lab/cathedral-lab": [
+   {
+    "id": 50676075,
+    "repo": "cathedral-cathedral-lab/cathedral-lab",
+    "title": "Show HN: Cathedral Lab is an intelligence utility application",
+    "url": "https://github.com/cathedral-cathedral-lab/CATHEDRAL-LAB",
+    "author": "damienreeka",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-28T09:28:37+00:00",
+    "dead": false
+   }
+  ],
+  "sao-coding/locus": [
+   {
+    "id": 50675226,
+    "repo": "sao-coding/locus",
+    "title": "Show HN: Locus – A fast Windows database client built with Rust and GPUI",
+    "url": "https://github.com/sao-coding/locus",
+    "author": "lwh-x",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T06:21:48+00:00",
+    "dead": false
+   }
+  ],
+  "keshav-madhav/tidewall": [
+   {
+    "id": 50674969,
+    "repo": "keshav-madhav/tidewall",
+    "title": "Show HN: Tidewall – A wallpaper that makes room for your windows (Mac, Windows)",
+    "url": "https://github.com/Keshav-Madhav/tidewall",
+    "author": "KilloWatts",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-28T05:21:51+00:00",
+    "dead": false
+   }
+  ],
+  "riffkit/riffsheet": [
+   {
+    "id": 50674729,
+    "repo": "riffkit/riffsheet",
+    "title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
+    "url": "https://github.com/riffkit/riffsheet",
+    "author": "owen8372",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-28T04:36:50+00:00",
+    "dead": false
+   }
+  ],
+  "sadilet/ramusdb": [
+   {
+    "id": 50673880,
+    "repo": "sadilet/ramusdb",
+    "title": "Show HN: RamusDB is an inmem KV database with branching",
+    "url": "https://github.com/sadilet/ramusdb",
+    "author": "sadilet",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-28T02:35:06+00:00",
+    "dead": false
+   }
+  ],
+  "plain-org/plain-auth": [
+   {
+    "id": 50673212,
+    "repo": "plain-org/plain-auth",
+    "title": "Show HN: Plain-Auth an open-source authentication library for Go",
+    "url": "https://github.com/Plain-Org/plain-auth",
+    "author": "NabilSince",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-28T00:41:09+00:00",
+    "dead": false
+   }
+  ],
+  "francescor/oscura-atti": [
+   {
+    "id": 50672402,
+    "repo": "francescor/oscura-atti",
+    "title": "Show HN: Redact personal data in documents with consistent labels",
+    "url": "https://github.com/francescor/oscura-atti",
+    "author": "oriettaxx",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-27T22:40:12+00:00",
+    "dead": false
+   }
+  ],
+  "routeflags/ai-citation-monitor": [
+   {
+    "id": 50672315,
+    "repo": "routeflags/ai-citation-monitor",
+    "title": "Show HN: A CLI that measures whether AI answers cite your site",
+    "url": "https://github.com/routeflags/ai-citation-monitor",
+    "author": "smapira",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T22:29:07+00:00",
+    "dead": false
+   }
+  ],
+  "marvinviverge/virtum": [
+   {
+    "id": 50671929,
+    "repo": "marvinviverge/virtum",
+    "title": "Show HN: Virtum – Docker-like CLI for local KVM VMs and multi-VM labs",
+    "url": "https://github.com/Marvinviverge/virtum",
+    "author": "Marvin-Virtum",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T21:38:36+00:00",
+    "dead": false
+   }
+  ],
+  "yassershkeir/glossbeam-open": [
+   {
+    "id": 50671383,
+    "repo": "yassershkeir/glossbeam-open",
+    "title": "Show HN: Glossbeam – Highlight text on your Mac to see an explanation beside it",
+    "url": "https://github.com/YasserShkeir/glossbeam-open",
+    "author": "yassershkeir",
+    "points": 8,
+    "comments": 0,
+    "created_at": "2026-11-27T20:34:54+00:00",
+    "dead": false
+   }
+  ],
+  "run-llama/sentinel": [
+   {
+    "id": 50671343,
+    "repo": "run-llama/sentinel",
+    "title": "Show HN: Sentinel, live monitoring tool for coding agent sabotage",
+    "url": "https://github.com/run-llama/sentinel",
+    "author": "pierre",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-27T20:29:33+00:00",
+    "dead": false
+   }
+  ],
+  "dotenc/dotenc": [
+   {
+    "id": 50670914,
+    "repo": "dotenc/dotenc",
+    "title": "Show HN: dotenc – Git-native encrypted environments powered by your SSH keys",
+    "url": "https://github.com/dotenc/dotenc",
+    "author": "ivanfilhoz",
+    "points": 3,
+    "comments": 2,
+    "created_at": "2026-11-27T19:49:24+00:00",
+    "dead": false
+   }
+  ],
+  "ritualdev-lab/poly": [
+   {
+    "id": 50670715,
+    "repo": "ritualdev-lab/poly",
+    "title": "Show HN: Poly – One CLI and PURL syntax across 26 language package managers",
+    "url": "https://github.com/RitualDev-Lab/poly",
+    "author": "RitualDev",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T19:27:25+00:00",
+    "dead": false
+   }
+  ],
+  "stak-technologies/machine-load": [
+   {
+    "id": 50670688,
+    "repo": "stak-technologies/machine-load",
+    "title": "Show HN: Machine-load – see which AI coding session is slowing your Mac",
+    "url": "https://github.com/Stak-Technologies/machine-load",
+    "author": "michaelraygrant",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T19:24:30+00:00",
+    "dead": false
+   }
+  ],
+  "calypso-so/elephant-mcp": [
+   {
+    "id": 50669845,
+    "repo": "calypso-so/elephant-mcp",
+    "title": "Show HN: Simple multimodal RAG for ChatGPT (calypso.so)",
+    "url": "https://github.com/calypso-so/elephant-mcp",
+    "author": "ag_21",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T18:08:52+00:00",
+    "dead": false
+   }
+  ],
+  "estrindavid/breakpoint": [
+   {
+    "id": 50669662,
+    "repo": "estrindavid/breakpoint",
+    "title": "Show HN: Breakpoint – helps manage your breaks so you can focus on your work",
+    "url": "https://github.com/estrindavid/breakpoint",
+    "author": "davidest",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T17:55:33+00:00",
+    "dead": false
+   }
+  ],
+  "jolovicdev/shandu": [
+   {
+    "id": 50669108,
+    "repo": "jolovicdev/shandu",
+    "title": "Show HN: Shandu 4.0 – Local sleek deep research agent that audits every citation",
+    "url": "https://github.com/jolovicdev/shandu",
+    "author": "jolovicdev",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T17:08:35+00:00",
+    "dead": false
+   }
+  ],
+  "lab700xorg/aisbom": [
+   {
+    "id": 50669043,
+    "repo": "lab700xorg/aisbom",
+    "title": "Show HN: AIsbom – ML model scanner, now with a public list of what it misses",
+    "url": "https://github.com/Lab700xOrg/aisbom/blob/main/docs/bypass-scorecard.md",
+    "author": "lab700xdev",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T17:03:07+00:00",
+    "dead": false
+   }
+  ],
+  "john99101/claude-code-project-template": [
+   {
+    "id": 50669015,
+    "repo": "john99101/claude-code-project-template",
+    "title": "Show HN: Hooks that stop Claude Code from faking tests and inventing packages",
+    "url": "https://github.com/John99101/claude-code-project-template",
+    "author": "john6601",
+    "points": 4,
+    "comments": 3,
+    "created_at": "2026-11-27T17:01:08+00:00",
+    "dead": false
+   }
+  ],
+  "xcalts/protoncalendar-ro-api": [
+   {
+    "id": 50669013,
+    "repo": "xcalts/protoncalendar-ro-api",
+    "title": "Show HN: A self-hosted, read-only API for Proton Calendar",
+    "url": "https://github.com/xcalts/protoncalendar-ro-api",
+    "author": "xcalts",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T17:00:56+00:00",
+    "dead": false
+   }
+  ],
+  "akshaysharma1088/dataranger": [
+   {
+    "id": 50668560,
+    "repo": "akshaysharma1088/dataranger",
+    "title": "Show HN: DataRanger – data repair that must prove each fix against the source",
+    "url": "https://github.com/akshaysharma1088/dataranger",
+    "author": "akshaysharma108",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T16:19:04+00:00",
+    "dead": false
+   }
+  ],
+  "marciob/grok-x-mcp": [
+   {
+    "id": 50668372,
+    "repo": "marciob/grok-x-mcp",
+    "title": "Show HN: An MCP that searches X using your own Grokbot plan",
+    "url": "https://github.com/marciob/grok-x-mcp",
+    "author": "marciob",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-27T16:01:15+00:00",
+    "dead": false
+   }
+  ],
+  "phnx-labs/browser-cli": [
+   {
+    "id": 50668235,
+    "repo": "phnx-labs/browser-cli",
+    "title": "Show HN: Browser-CLI – coding agents in your own signed-in browser",
+    "url": "https://github.com/phnx-labs/browser-cli",
+    "author": "muqsitnawaz",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T15:48:23+00:00",
+    "dead": false
+   }
+  ],
+  "t-k/targeted-mutation": [
+   {
+    "id": 50667811,
+    "repo": "t-k/targeted-mutation",
+    "title": "Show HN: Targeted Mutation Testing – Observation-guided mutation testing tool",
+    "url": "https://github.com/t-k/targeted-mutation",
+    "author": "tk6879",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T15:07:53+00:00",
+    "dead": false
+   }
+  ],
+  "open-kanvas/kanvas": [
+   {
+    "id": 50667702,
+    "repo": "open-kanvas/kanvas",
+    "title": "Show HN: Kanvas – an open-source screen for your agents",
+    "url": "https://github.com/open-kanvas/kanvas",
+    "author": "sandvik",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T15:00:00+00:00",
+    "dead": false
+   }
+  ],
+  "orkestralai/codesignflo": [
+   {
+    "id": 50667572,
+    "repo": "orkestralai/codesignflo",
+    "title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
+    "url": "https://github.com/orkestralai/codesignflo",
+    "author": "saccodd",
+    "points": 5,
+    "comments": 4,
+    "created_at": "2026-11-27T14:48:13+00:00",
+    "dead": false
+   }
+  ],
+  "xheiop/peerdeck": [
+   {
+    "id": 50667535,
+    "repo": "xheiop/peerdeck",
+    "title": "Show HN: Peerdeck – QBittorrent/Transmission Remote for macOS/iOS",
+    "url": "https://github.com/xheiop/Peerdeck",
+    "author": "xheiop",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T14:44:28+00:00",
+    "dead": false
+   }
+  ],
+  "yun87457-web/pgseal": [
+   {
+    "id": 50667491,
+    "repo": "yun87457-web/pgseal",
+    "title": "Show HN: Pgseal – Zero-data-access Postgres/Supabase schema drift and RLS guard",
+    "url": "https://github.com/yun87457-web/pgseal",
+    "author": "kannsky",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T14:40:19+00:00",
+    "dead": false
+   }
+  ],
+  "hyuntae-jeong/woodada": [
+   {
+    "id": 50667197,
+    "repo": "hyuntae-jeong/woodada",
+    "title": "Show HN: Woodada – Cats that run across your taskbar as your CPU gets busy",
+    "url": "https://github.com/Hyuntae-Jeong/Woodada",
+    "author": "latissi",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T14:14:20+00:00",
+    "dead": false
+   }
+  ],
+  "kyisaiah47/permission-slips": [
+   {
+    "id": 50667091,
+    "repo": "kyisaiah47/permission-slips",
+    "title": "Show HN: Permission Slips: only your prompt can issue coding-agent grants",
+    "url": "https://github.com/kyisaiah47/permission-slips",
+    "author": "kyisaiah47",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-27T14:05:56+00:00",
+    "dead": false
+   }
+  ],
+  "leselecta/dubdigger-data": [
+   {
+    "id": 50667038,
+    "repo": "leselecta/dubdigger-data",
+    "title": "Show HN: Dub Digger dataset, a curated graph of the dub techno scene (SQLite)",
+    "url": "https://github.com/leselecta/dubdigger-data",
+    "author": "ferrarosimone",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T14:00:22+00:00",
+    "dead": false
+   }
+  ],
+  "swamigawai/recon": [
+   {
+    "id": 50666947,
+    "repo": "swamigawai/recon",
+    "title": "Show HN: Recon – Air-gapped preflight data gate and Python AST adapter compiler",
+    "url": "https://github.com/swamigawai/recon",
+    "author": "swamigawai",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T13:52:45+00:00",
+    "dead": false
+   }
+  ],
+  "zanex-dev/reiji-maigo": [
+   {
+    "id": 50666547,
+    "repo": "zanex-dev/reiji-maigo",
+    "title": "Show HN: Reiji-Maigo – Zero-dep SQLite agent memory without vector DBs",
+    "url": "https://github.com/zanex-dev/reiji-maigo",
+    "author": "zanex-dev",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T13:12:37+00:00",
+    "dead": false
+   }
+  ],
+  "amicolinux/tumblr-likes-calendar": [
+   {
+    "id": 50666386,
+    "repo": "amicolinux/tumblr-likes-calendar",
+    "title": "Show HN: Tumblr Likes Calendar – heatmap, search and gallery for Tumblr likes",
+    "url": "https://github.com/Amicolinux/tumblr-likes-calendar",
+    "author": "Hakurendev",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T12:55:47+00:00",
+    "dead": false
+   }
+  ],
+  "charmbracelet/turtle": [
+   {
+    "id": 50666022,
+    "repo": "charmbracelet/turtle",
+    "title": "Show HN: Turtle, an importable coreutils implementation in Go",
+    "url": "https://github.com/charmbracelet/turtle",
+    "author": "andreynering",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-27T12:14:57+00:00",
+    "dead": false
+   }
+  ],
+  "morvanvivien/pytrends-cloud": [
+   {
+    "id": 50665958,
+    "repo": "morvanvivien/pytrends-cloud",
+    "title": "Show HN: Pytrends-cloud, pytrends without the 429 errors",
+    "url": "https://github.com/morvanvivien/pytrends-cloud",
+    "author": "bibian44",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T12:07:47+00:00",
+    "dead": false
+   }
+  ],
+  "radiosilence/askama-analyzer": [
+   {
+    "id": 50665814,
+    "repo": "radiosilence/askama-analyzer",
+    "title": "Show HN: Askama-analyzer – LSP support for Askama templates",
+    "url": "https://github.com/radiosilence/askama-analyzer",
+    "author": "antihero",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T11:53:20+00:00",
+    "dead": false
+   }
+  ],
+  "legend-of-alan/ghostmode": [
+   {
+    "id": 50665796,
+    "repo": "legend-of-alan/ghostmode",
+    "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+    "url": "https://github.com/legend-of-alan/ghostmode",
+    "author": "legend-of-alan",
+    "points": 4,
+    "comments": 4,
+    "created_at": "2026-11-27T11:51:03+00:00",
+    "dead": false
+   }
+  ],
+  "shahil-kv/lelvo": [
+   {
+    "id": 50665204,
+    "repo": "shahil-kv/lelvo",
+    "title": "Show HN: Lelvo – Open-source, end-to-end encrypted photo backup with no servers",
+    "url": "https://github.com/shahil-kv/Lelvo",
+    "author": "shahileee",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T10:24:18+00:00",
+    "dead": false
+   }
+  ],
+  "rahulkhairnarr/docx-to-pdf-converter": [
+   {
+    "id": 50664783,
+    "repo": "rahulkhairnarr/docx-to-pdf-converter",
+    "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
+    "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+    "author": "rahulkhairnarr",
+    "points": 4,
+    "comments": 0,
+    "created_at": "2026-11-27T09:32:01+00:00",
+    "dead": false
+   }
+  ],
+  "nielstron/brushkin": [
+   {
+    "id": 50664650,
+    "repo": "nielstron/brushkin",
+    "title": "Show HN: Mobile-friendly image editor inspired by GIMP (layers, selection, etc)",
+    "url": "https://github.com/nielstron/brushkin",
+    "author": "nielstron",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T09:13:22+00:00",
+    "dead": false
+   }
+  ],
+  "tony-stark2025/piton": [
+   {
+    "id": 50664409,
+    "repo": "tony-stark2025/piton",
+    "title": "Show HN: Piton Lockfile and static supply-chain scanner for MCP/coding agent",
+    "url": "https://github.com/tony-stark2025/piton",
+    "author": "tony_starkling",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-27T08:37:25+00:00",
+    "dead": false
+   }
+  ],
+  "404kidwiz/antigravity-action-launchpad": [
+   {
+    "id": 50664273,
+    "repo": "404kidwiz/antigravity-action-launchpad",
+    "title": "Show HN: Action Launchpad – Zero-Framework Inline MCP UI for Antigravity",
+    "url": "https://github.com/404kidwiz/antigravity-action-launchpad",
+    "author": "awmorris83",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-27T08:20:59+00:00",
+    "dead": false
+   }
+  ],
+  "grfdsasdvef/awesome-hft-cpp23-internals": [
+   {
+    "id": 50664228,
+    "repo": "grfdsasdvef/awesome-hft-cpp23-internals",
+    "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers",
+    "url": "https://github.com/grfdsasdvef/awesome-hft-cpp23-internals",
+    "author": "snowdensay",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T08:16:28+00:00",
+    "dead": false
+   }
+  ],
+  "smartmobilehouse/clinical-trial-decision-lab": [
+   {
+    "id": 50664036,
+    "repo": "smartmobilehouse/clinical-trial-decision-lab",
+    "title": "Show HN: Benchmark of AI decision models on systematic-review screening",
+    "url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab",
+    "author": "jpietrus1",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-27T07:51:35+00:00",
+    "dead": false
+   }
+  ],
+  "shreyas123g/autumndeck": [
+   {
+    "id": 50663078,
+    "repo": "shreyas123g/autumndeck",
+    "title": "Show HN: AutumnDeck – Native Rust Windows 11 taskbar and widget suite",
+    "url": "https://github.com/Shreyas123g/AutumnDeck",
+    "author": "autumndeck92",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-27T05:20:24+00:00",
+    "dead": false
+   }
+  ],
+  "lifan-builds/faster-mac-use": [
+   {
+    "id": 50661603,
+    "repo": "lifan-builds/faster-mac-use",
+    "title": "Show HN: Faster Mac Use – Background Chrome/macOS MCP and 5-lane routing skill",
+    "url": "https://github.com/lifan-builds/faster-mac-use",
+    "author": "lifan-builds",
+    "points": 6,
+    "comments": 0,
+    "created_at": "2026-11-27T01:07:18+00:00",
+    "dead": false
+   }
+  ],
+  "sekacorn/linux-of-ai": [
+   {
+    "id": 50661086,
+    "repo": "sekacorn/linux-of-ai",
+    "title": "Show HN: Linux of AI, score and prove how locked-in your AI stack is",
+    "url": "https://github.com/sekacorn/Linux-of-Ai",
+    "author": "Saya24f",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T23:40:29+00:00",
+    "dead": false
+   }
+  ],
+  "aigeano/kaju": [
+   {
+    "id": 50660837,
+    "repo": "aigeano/kaju",
+    "title": "Show HN: Kaju – Annotate, comment and collaborate with Claude Code",
+    "url": "https://github.com/aigeano/kaju",
+    "author": "aigeano",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T23:03:42+00:00",
+    "dead": false
+   }
+  ],
+  "octelium/cordium": [
+   {
+    "id": 50660739,
+    "repo": "octelium/cordium",
+    "title": "Show HN: Sandbox platform on Kubernetes for secure remote access without secrets",
+    "url": "https://github.com/octelium/cordium",
+    "author": "geoctl",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T22:49:50+00:00",
+    "dead": false
+   }
+  ],
+  "obendidi/trackflow": [
+   {
+    "id": 50660529,
+    "repo": "obendidi/trackflow",
+    "title": "Show HN: Track people in video locally without AGPL or cloud APIs",
+    "url": "https://github.com/obendidi/trackflow",
+    "author": "ouail_bendidi",
+    "points": 2,
+    "comments": 1,
+    "created_at": "2026-11-26T22:28:25+00:00",
+    "dead": false
+   }
+  ],
+  "adityajandu/rpc-dart": [
+   {
+    "id": 50659956,
+    "repo": "adityajandu/rpc-dart",
+    "title": "Show HN: Dart-TS Bridge",
+    "url": "https://github.com/AdityaJandu/rpc-dart",
+    "author": "rearview",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-26T21:21:43+00:00",
+    "dead": false
+   }
+  ],
+  "oim-media/oim": [
+   {
+    "id": 50659669,
+    "repo": "oim-media/oim",
+    "title": "Show HN: OIM – Multilingual interactive images inside a signed PNG (Apache-2.0)",
+    "url": "https://github.com/oim-media/oim",
+    "author": "jxue0",
+    "points": 1,
+    "comments": 1,
+    "created_at": "2026-11-26T20:52:40+00:00",
+    "dead": false
+   }
+  ],
+  "workinbox-io/inbox": [
+   {
+    "id": 50658338,
+    "repo": "workinbox-io/inbox",
+    "title": "Show HN: A OS workspace for small companies, 6 in 1",
+    "url": "https://github.com/workinbox-io/inbox",
+    "author": "jkalamarz",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-26T18:52:29+00:00",
+    "dead": false
+   }
+  ],
+  "gary23w/f-ck_data_brokers": [
+   {
+    "id": 50658191,
+    "repo": "gary23w/f-ck_data_brokers",
+    "title": "Show HN: Fuck_data_brokers.py",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "author": "gary23w",
+    "points": 262,
+    "comments": 60,
+    "created_at": "2026-11-26T18:37:21+00:00",
+    "dead": false
+   }
+  ],
+  "fwilhe2/grind": [
+   {
+    "id": 50658013,
+    "repo": "fwilhe2/grind",
+    "title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
+    "url": "https://github.com/fwilhe2/grind",
+    "author": "fwilhe",
+    "points": 5,
+    "comments": 2,
+    "created_at": "2026-11-26T18:20:41+00:00",
+    "dead": false
+   }
+  ],
+  "harsh-1877/dev-mem": [
+   {
+    "id": 50657159,
+    "repo": "harsh-1877/dev-mem",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem",
+    "author": "HarsH_1849",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T16:59:24+00:00",
+    "dead": false
+   },
+   {
+    "id": 50657069,
+    "repo": "harsh-1877/dev-mem",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem",
+    "author": "HarsH_1877",
+    "points": 8,
+    "comments": 0,
+    "created_at": "2026-11-26T16:51:34+00:00",
+    "dead": false
+   }
+  ],
+  "rxliuli/sim-drop": [
+   {
+    "id": 50657070,
+    "repo": "rxliuli/sim-drop",
+    "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
+    "url": "https://github.com/rxliuli/sim-drop",
+    "author": "rxliuli",
+    "points": 64,
+    "comments": 21,
+    "created_at": "2026-11-26T16:51:38+00:00",
+    "dead": false
+   }
+  ],
+  "graphvein/graphvein": [
+   {
+    "id": 50656925,
+    "repo": "graphvein/graphvein",
+    "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+    "url": "https://github.com/graphvein/graphvein/",
+    "author": "saptashwa",
+    "points": 3,
+    "comments": 1,
+    "created_at": "2026-11-26T16:36:38+00:00",
+    "dead": false
+   }
+  ],
+  "doors-dev/neui": [
+   {
+    "id": 50656688,
+    "repo": "doors-dev/neui",
+    "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+    "url": "https://github.com/doors-dev/neui",
+    "author": "derstruct",
+    "points": 2,
+    "comments": 0,
+    "created_at": "2026-11-26T16:09:36+00:00",
+    "dead": false
+   }
+  ],
+  "tope-olajide/clockwork": [
+   {
+    "id": 50656233,
+    "repo": "tope-olajide/clockwork",
+    "title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+    "url": "https://github.com/tope-olajide/clockwork",
+    "author": "temitope001",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T15:21:32+00:00",
+    "dead": false
+   }
+  ],
+  "glattziehen/lazyfwd": [
+   {
+    "id": 50656067,
+    "repo": "glattziehen/lazyfwd",
+    "title": "Show HN: Lazyfwd, a TUI for managing SSH port forwards",
+    "url": "https://github.com/glattziehen/lazyfwd",
+    "author": "mwil1000",
+    "points": 6,
+    "comments": 0,
+    "created_at": "2026-11-26T15:03:08+00:00",
+    "dead": false
+   }
+  ],
+  "breaktroughf1/lockward": [
+   {
+    "id": 50656050,
+    "repo": "breaktroughf1/lockward",
+    "title": "Show HN: Lockward – a lockfile for skills and MCP servers your AI agent loads",
+    "url": "https://github.com/Breaktroughf1/lockward",
+    "author": "noealrajeev",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T15:01:29+00:00",
+    "dead": false
+   }
+  ],
+  "pierridotite/mobile-agent-testers": [
+   {
+    "id": 50655803,
+    "repo": "pierridotite/mobile-agent-testers",
+    "title": "Show HN: AI agents explore your mobile app, then their paths replay as tests",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "author": "pierridotite",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T14:39:23+00:00",
+    "dead": false
+   }
+  ],
+  "yashwanthkamireddi/skykeep": [
+   {
+    "id": 50655660,
+    "repo": "yashwanthkamireddi/skykeep",
+    "title": "Show HN: Skykeep – bring your Linux or Windows PC into your Apple ecosystem",
+    "url": "https://github.com/YashwanthKamireddi/Skykeep",
+    "author": "YashOnYC",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-26T14:26:44+00:00",
+    "dead": false
+   }
+  ],
+  "batanus/lip-dictation": [
+   {
+    "id": 50655639,
+    "repo": "batanus/lip-dictation",
+    "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+    "url": "https://github.com/batanus/lip-dictation",
+    "author": "dima7711",
+    "points": 18,
+    "comments": 2,
+    "created_at": "2026-11-26T14:25:08+00:00",
+    "dead": false
+   }
+  ],
+  "takashiidobe/slate": [
+   {
+    "id": 50655536,
+    "repo": "takashiidobe/slate",
+    "title": "Show HN: Slate, a C to Rust Transpiler for multiple targets",
+    "url": "https://github.com/takashiidobe/slate",
+    "author": "idobe",
+    "points": 3,
+    "comments": 0,
+    "created_at": "2026-11-26T14:15:40+00:00",
+    "dead": false
+   }
+  ],
+  "caphtech/kestrom": [
+   {
+    "id": 50654870,
+    "repo": "caphtech/kestrom",
+    "title": "Show HN: Kestrom – Byte-verifiable LLM edits, IFC decoding, and backdoor scans",
+    "url": "https://github.com/CAPHTECH/kestrom",
+    "author": "rizumita",
+    "points": 1,
+    "comments": 0,
+    "created_at": "2026-11-26T13:02:12+00:00",
+    "dead": false
+   }
+  ],
+  "penielny/selenia": [
+   {
+    "id": 50654686,
+    "repo": "penielny/selenia",
+    "title": "Show HN: Selenia – Plain-English Selenium locators from a 24 MB model, no LLM",
+    "url": "https://github.com/penielny/selenia",
+    "author": "penielny",
+    "points": 5,
+    "comments": 0,
+    "created_at": "2026-11-26T12:42:43+00:00",
+    "dead": false
+   }
+  ]
+ }
+}
